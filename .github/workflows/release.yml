@@ -73,4 +73,5 @@ jobs:
           gh release upload "${{ steps.version.outputs.tag }}" \
             everything-shields.zip \
             dist/module.json \
+            pathbuilder-pack.json \
             --clobber

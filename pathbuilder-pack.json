@@ -1,0 +1,2397 @@
+{
+  "customPackID": "c307384e-d1ae-4f87-acae-074d5d3c70d3",
+  "customPackName": "Everything Shields",
+  "listCustomFeats": [
+    {
+      "id": "b99fdfa3-ff1a-46af-8d52-5359aa6814a7",
+      "name": "Disrupting Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Prerequisites&nbsp;</strong>trained in shield attacks</p>\n<p><strong>Requirements&nbsp;</strong>You have a light shield raised.</p>\n<p><strong>Trigger&nbsp;</strong>An adjacent enemy uses an action with the concentrate trait.</p>\n<hr />\n<p>You watch enemies for that single moment when they focus their attention on a difficult task, and that's when you strike. Attempt an attack roll against the target's AC using a shield that satisfies the requirements of this ability.</p>\n<p>This attack deals no damage, but on a hit the target is off-guard until the start of your next turn.</p>\n<p>On a critical success, the target's action is disrupted and has no effect.</p>\n<p>On a failure or critical failure, your shield loses Hit Points equal to the creature's level. On a success or critical success, your shield loses Hit Points equal to two times the creature's level.</p>",
+      "traits": "Attack, Concentrate, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "b99fdfa3-ff1a-46af-8d52-5359aa6814a7"
+    },
+    {
+      "id": "bb68e82f-da3a-4e84-94b3-b6ec4150d3d2",
+      "name": "Bulwark Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Requirements </strong>You have a heavy shield raised.</p>\n<p><strong>Trigger </strong>You and at least one other ally are in an area of effect that deals damage or has the visual trait.</p>\n<hr />\n<p>You plant your massive shield at an angle to absorb explosions and protect your allies' eyes. You create a 15-foot cone of protected space. You and any allies who are within this protected space receive the following benefits.</p>\n<p>If the effect deals damage, reduce the damage that you and your allies take as if you had used the Shield Block reaction against the effect. Your shield takes double damage, reduced by its Hardness as normal.</p>\n<p>If the effect has the visual trait, you and your allies within the protected space receive a +2 circumstance bonus to your saving throws against the effect.</p>\n<p>If the effect has both, you receive both benefits.</p>",
+      "traits": "3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "bb68e82f-da3a-4e84-94b3-b6ec4150d3d2"
+    },
+    {
+      "id": "c419e8de-cbef-4010-bb5e-8a5c0ca194d8",
+      "name": "Shoving Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Requirements </strong>You have a heavy shield raised.</p>\n<p><strong>Trigger </strong>An adjacent enemy critically fails an attack against you or an ally.</p>\n<hr />\n<p>When an enemy fumbles their attack, you use the enormous heft of your shield to bully the enemy backward. You <span data-pf2-action=\"shove\" data-pf2-glyph=\"A\">Shove</span> the enemy, without needing a free hand to do so. This action doesn't count toward your multiple attack penalty, and your multiple attack&nbsp; penalty doesn't apply to this action.</p>\n<p>Your shield is no longer raised after you take this reaction, and it loses Hit Points equal to the creature's level on a failure or critical failure, or two times the creature's level on a success or critical success.</p>",
+      "traits": "3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "c419e8de-cbef-4010-bb5e-8a5c0ca194d8"
+    },
+    {
+      "id": "5ef971ff-e472-43bc-a928-708c6cc7b087",
+      "name": "Covering Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Requirements </strong>You have a medium shield raised.</p>\n<p><strong>Trigger </strong>An enemy attacks an adjacent ally with a reaction that was triggered by the ally leaving their current square, but has not yet rolled.</p>\n<hr />\n<p>You launch yourself into the void left by your ally and cover their escape, potentially leaving yourself unprotected. Stride into the space the ally left with the movement that triggered this reaction. The enemy's attack now targets you instead. If the attack is a hit or critical hit, your shield takes damage as if you had used the Shield Block reaction against the attack, but it does not reduce the&nbsp; damage you take.</p>",
+      "traits": "Move, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "5ef971ff-e472-43bc-a928-708c6cc7b087"
+    },
+    {
+      "id": "d5a119e9-3628-4cd8-a74e-01d6d8cdfdb0",
+      "name": "Catch and Twist",
+      "action": 0,
+      "textDescription": "<p><strong>Prerequisites&nbsp;</strong>trained in shield attacks</p>\n<p><strong>Requirements&nbsp;</strong>You are wielding a shield gauntlet and have it raised.</p>\n<p><strong>Trigger&nbsp;</strong>A foe critically fails a melee attack against you.</p>\n<hr />\n<p>You not only catch the foe's attack in your shield gauntlet, but you take the opportunity to put them off balance or even make them drop their weapon. Attempt a shield attack against the triggering creature's AC.</p>\n<p>&nbsp;</p>\n<p><strong>Critical Success</strong> If the attack was a weapon attack, the weapon is disarmed. If the weapon's bulk would make you encumbered, it falls at your feet, otherwise you keep it in your hand. If you keep it in your hand, you are not considered to be wielding the weapon, but you may spend an action to Change Grip on your turn to do so.</p>\n<p>If you keep the weapon in your hand, your shield gauntlet is no longer raised. If the attack was made with an unarmed attack, the target instead takes a -2 circumstance penalty to attacks made with that unarmed attack and is clumsy 1 or enfeebled 1 (your choice) for 1 round. The shield gauntlet loses Hit Points equal to two times the creature's level.</p>\n<p><strong>Success</strong> The foe takes a -2 circumstance penalty to attacks made with the triggering weapon or unarmed attack. The shield gauntlet loses Hit Points equal to two times the creature's level.</p>\n<p><strong>Failure</strong> No effect.</p>\n<p><strong>Critical Failure</strong> You fail to cause the enemy any trouble, and damage your gauntlet in the process. Roll the creature's damage as if it had hit with the attack and apply it to the gauntlet, reducing the damage by the gauntlet's Hardness as normal.&nbsp;</p>",
+      "traits": "Attack, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "d5a119e9-3628-4cd8-a74e-01d6d8cdfdb0"
+    },
+    {
+      "id": "85673a50-974a-4e1e-aa90-4cc6c7a37892",
+      "name": "Intercepting Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Requirements</strong> You have a light shield raised. This cannot be used with a shield gauntlet.</p>\n<p><strong>Trigger</strong> An ally within 15 feet is hit by a ranged weapon attack, and a +2 circumstance bonus to AC would turn the critical hit into a hit or the hit into a miss.</p>\n<hr />\n<p>You quickly throw your shield to intercept a projectile and knock it slightly off course. Your ally gains a +2 circumstance bonus to AC against the triggering attack. This turns the triggering critical hit into a hit, or the triggering hit into a miss. Your shield is no longer raised.</p>\n<p>If the shield has a returning or throwing rune, it returns immediately to the hand that threw it. Otherwise, the shield lands in a square of your choosing that is adjacent to the ally who&nbsp; received the bonus.</p>\n<p>If you have Reflexive Shield or Mirror Shield, or any other feat that allows you to reduce or redirect damage from non-physical attacks using your shield, you can use Intercepting Shield to grant your ally this bonus against ranged unarmed attacks and ranged magical attacks in addition to the normal trigger.&nbsp;</p><p><strong>Precious-material note:</strong> A djezet or noqual shield also grants this reaction against ranged magical attacks and ranged unarmed attacks.</p>",
+      "traits": "Manipulate, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "uniqueIdentiier": "85673a50-974a-4e1e-aa90-4cc6c7a37892"
+    },
+    {
+      "name": "Directed Shatter",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "action": -1,
+      "textDescription": "<p><strong>Trigger</strong> You use the Shield Block reaction in response to a critical success from an attack and your Mirror adjustment would be broken or destroyed.</p>\n<p><strong>Effect</strong> You push the shield forward as your mirror is broken, angling the shield to spray broken glass into your enemy's face. The triggering creature must make a Reflex save against the better of your class DC or spell DC.</p>\n<hr />\n<p><strong>Critical Success</strong> The triggering creature is unaffected.</p>\n<p><strong>Success</strong> The triggering creature is Dazzled for 1 round.</p>\n<p><strong>Failure</strong> The triggering creature is Blinded for 1 round.</p>\n<p><strong>Critical Failure</strong> The triggering creature is Blinded for 1 minute.</p>",
+      "traits": "3rd Party",
+      "uniqueIdentiier": "f1b9c1a8-6c5c-45cc-9e15-4c9c3c7d8b21",
+      "id": "f1b9c1a8-6c5c-45cc-9e15-4c9c3c7d8b21"
+    },
+    {
+      "id": "03ce2a75-5b85-427e-893e-cc57fe8ad979",
+      "name": "Aiding Shield",
+      "action": 0,
+      "textDescription": "<p><strong>Prerequisites </strong>trained in shield attacks.</p>\n<p><strong>Requirements </strong>You have a medium shield raised.</p>\n<p><strong>Trigger </strong>An ally attempts a skill check against an enemy that you are adjacent to.</p>\n<hr />\n<p>You use your shield to create space on the battlefield and distract opponents, with a mind to create openings for your allies' plans. Attempt an attack roll with your shield and use the result as your check to Aid your ally's skill check. For the purpose of this Aid check, the Raise a Shield action was your preparation for this reaction. Your shield is no longer raised after you take this&nbsp; reaction, and it loses Hit Points equal to the creature's level on a failure or critical failure, or two times the creature's level on a success or critical success.</p>",
+      "traits": "Concentrate, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "timestamp": "1660748574982",
+      "uniqueIdentiier": "03ce2a75-5b85-427e-893e-cc57fe8ad979"
+    },
+    {
+      "name": "Shield Ricochet Stance",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "action": 1,
+      "textDescription": "<p>You adopt a stance designed to rebound your thrown shield back toward you. While you are in this stance, any thrown shield you use as part of a ranged Strike to deal bludgeoning or slashing damage immediately return to your hand, enabling you to use them for additional Strikes.</p>\n<p>You must be within the shield's listed range increment and have a hand free to catch the weapon. If you make a ranged Strike with a thrown shield outside of its listed range increment, it instead flies back toward you a number of feet equal to its listed range increment and then falls to the ground.</p>\n<p>Effect: Shield Ricochet Stance</p>",
+      "traits": "Stance, 3rd Party",
+      "uniqueIdentiier": "c8ef2c9b-8fa0-40f2-9b1e-d54a5b9a7c11",
+      "id": "c8ef2c9b-8fa0-40f2-9b1e-d54a5b9a7c11"
+    },
+    {
+      "uniqueIdentiier": "ebeed162-6f09-4013-ad7a-91fefdb88030",
+      "name": "Shield Proficiency",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "ebeed162-6f09-4013-ad7a-91fefdb88030",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 1,
+      "textDescription": "<p>You become trained in attacks made with shields, shield attachments, and shield adjustments that function as weapons. Whenever you gain a class feature that grants you expert or greater proficiency in certain weapons, you also gain that proficiency with shield attacks.</p>\n<p>Note that there is no proficiency requirement to be able to Raise a Shield or use the Shield Block reaction.</p>",
+      "traits": "Common, General, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "c933faf5-5e7e-495b-a81f-b745768b80fd",
+      "name": "Shield Raft",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "c933faf5-5e7e-495b-a81f-b745768b80fd",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 1,
+      "textDescription": "<p>You can use your large shield to give yourself buoyancy. If you are wearing or wielding a heavy shield, you gain a +2 circumstance bonus to Athletics checks to Swim on the surface of water (or other large body of liquid). This bonus does not apply to Swim checks made while underwater. If you are a master in Athletics, this circumstance bonus increases to +3.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Athletics": 2
+      }
+    },
+    {
+      "uniqueIdentiier": "51892bc3-fbcb-4d83-963b-f3c99299d053",
+      "name": "Shield Kite",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "51892bc3-fbcb-4d83-963b-f3c99299d053",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 15,
+      "textDescription": "<p>You are so in tune with the movement of air currents and the displacement of your body weight that you can manipulate the aerodynamics of your shield to glide through the air. When you are wielding a shield and you begin to fall, you may hold your shield overhead as a free action to slow your fall. You glide slowly toward the ground, 5 feet down and up to 25 feet forward through the air.</p>\n<p>On subsequent turns you may use an action to glide this way again. As long as you spend at least 1 action gliding each round and haven't yet reached the ground, you remain in the air at the end of your turn. You cannot Raise the Shield on the same turn that you use an action to glide in this way.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Acrobatics": 8
+      }
+    },
+    {
+      "uniqueIdentiier": "85bce240-2625-4896-97a8-7358fc7b25e1",
+      "name": "Daunting Barricade",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "85bce240-2625-4896-97a8-7358fc7b25e1",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "textDescription": "<p>You use your massive shield as much as a deterrent to aggression as you do to fight. When you are wielding a heavy shield and you attempt an Intimidation check to avoid a fight, such as Coercing potential enemies to stand down, you gain a +1 circumstance&nbsp; bonus to the check.</p>\n<p>If you have the Intimidating Prowess feat and its bonus would also apply when gaining the benefits of Daunting Barricade, increase the circumstance bonus of Daunting Barricade to +2, or +3 if your Strength score is 20 or higher.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Intimidation": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "176f5d8e-c4dd-436a-ac30-abb8f933c625",
+      "name": "Shield Flaunt",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "176f5d8e-c4dd-436a-ac30-abb8f933c625",
+      "reqFeats": [
+        "GENERAL_Bon Mot"
+      ],
+      "reqSpecials": [],
+      "level": 7,
+      "action": 0,
+      "textDescription": "<p><strong>Requirements </strong>You have a shield raised.</p>\n<p><strong>Trigger</strong> A foe misses you because of the circumstance bonus to AC granted by your shield.</p>\n<hr />\n<p>After deflecting an attack with your shield, you flaunt your prowess in your opponent's face, or shout invectives to shame them for their failure. You attempt a Bon Mot: Diplomacy against the triggering creature. The creature must still be within the range of your Bon Mot, but it loses the auditory and linguistic traits and gains the visual trait if you only taunt the creature with your shield.</p>\n<p>When used this way, the critical failure of Bon Mot becomes the following instead of its normal effects: \"Your taunt is so poorly executed you nearly lose your grip on your shield and have to quickly change your footing to catch your balance. You are Off-Guard for 1 round.\"</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Diplomacy": 6
+      }
+    },
+    {
+      "id": "0c1b80b7-8f88-4699-b671-e6401c9ecb75",
+      "name": "Light Shield Specialization",
+      "reqFeats": [
+        "GENERAL_Shield Block"
+      ],
+      "textDescription": "<p>You gain access to Catch and Twist, Disrupting Shield, and Intercepting Shield.&nbsp;</p>",
+      "traits": "Common, General, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "timestamp": "1660751353827",
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "d5a119e9-3628-4cd8-a74e-01d6d8cdfdb0",
+          "reference": "72a72823-8346-43fa-846d-bd75e80b3143"
+        },
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "b99fdfa3-ff1a-46af-8d52-5359aa6814a7",
+          "reference": "7a10a107-0e2e-4211-bf2e-9cbfa36bace6"
+        },
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "85673a50-974a-4e1e-aa90-4cc6c7a37892",
+          "reference": "d966617d-792e-4230-b7a2-6c042fa9ac6c"
+        }
+      ],
+      "uniqueIdentiier": "0c1b80b7-8f88-4699-b671-e6401c9ecb75",
+      "level": 1
+    },
+    {
+      "uniqueIdentiier": "ddd3444d-802d-4a01-b0e9-4411377e699e",
+      "name": "Defensive Rider",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "ddd3444d-802d-4a01-b0e9-4411377e699e",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 2,
+      "textDescription": "<p>You use your shield to prioritize deflecting blows that would knock you off your mount. If an attack or effect would cause you to fall off your mount while you are wielding a shield, such as an effect that would impose the prone condition on you, you gain a +2 circumstance bonus to your AC or the appropriate saving throw (and the associated DC) against that attack or effect. If you would already receive a circumstance bonus because your shield is&nbsp; raised, this effect increases the bonus granted by your shield.</p>\n<p>If you are subjected to an effect that normally causes you to automatically be prone or otherwise be knocked off your mount, such as the creature ability Knockdown, you instead may attempt a Reflex save with the circumstance bonus listed above, negating the condition on a success or critical success. The DC for this save is the standard DC based on the creature's level.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Nature": 4
+      }
+    },
+    {
+      "uniqueIdentiier": "12e4a54d-a84b-43d9-9e3f-232f3a9ee8b6",
+      "name": "Battle Gurney",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "12e4a54d-a84b-43d9-9e3f-232f3a9ee8b6",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "action": 1,
+      "textDescription": "<p><strong>Requirements </strong>you are wielding a heavy shield</p>\n<hr />\n<p>You quickly pull a wounded ally onto your shield and use it as a makeshift gurney to pull them to safety without worsening their wounds. Choose a willing or unconscious ally who is adjacent to you and is prone. You Stride, pulling the ally behind you 5 feet for each 5 feet of movement you take. You choose the path your ally takes as you pull them, but they must remain adjacent to you for the entire movement. This is forced movement for your ally.</p>",
+      "traits": "Common, Flourish, Move, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Medicine": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "f945bf9d-533d-4950-8f1d-1f300ea988a5",
+      "name": "Anathematic Defense",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "f945bf9d-533d-4950-8f1d-1f300ea988a5",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "textDescription": "<p>You have trained relentlessly to defend against the attacks of your ancient foes. When you use the Shield Block reaction to block an attack from an enemy whose sanctification is the opposite of your own, your shield's Hardness is increased by 1. For example, this applies if you have the holy trait and defend against an attack from a creature that has the unholy trait.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Religion": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "bc462235-34a9-48ac-b827-7c3f2a0587bf",
+      "name": "Shield Tinker",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "bc462235-34a9-48ac-b827-7c3f2a0587bf",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "textDescription": "<p>As a master craftsman you often find small ways to tweak your own equipment to give yourself an edge. You may apply two adjustments to your shields instead of one. The complexity of working with these adjustments prevents others from using shields that you have adjusted this way, unless they also have this feat.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Crafting": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "c5820a82-92ff-4f6e-bbc3-60bef4d76d0a",
+      "name": "Feinted Shield Charge",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "c5820a82-92ff-4f6e-bbc3-60bef4d76d0a",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements </strong>you are wielding a shield</p>\n<hr />\n<p>You are adept at charging toward an opponent just menacingly enough to convince them to square off with you, and that's when you break away. Choose a target that you can see. You Stride&nbsp; toward your target, then make a Deception check to <span data-pf2-action=\"feint\" data-pf2-glyph=\"F\">Feint</span> as long as you are&nbsp;within 20 feet of the target at the end of your Stride, ignoring the normal requirement that you be within melee reach of the target.</p>\n<p>Instead of the normal effects of a Feint, on a success the target is&nbsp; Off-Guard to the next attack that an ally attempts against the target. On a critical success, the target is off-guard to all attacks by your allies until the start of your next turn. The critical failure effects remain the same.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Deception": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "26bdbce6-22e6-49f4-b439-687265f54cdf",
+      "name": "Practiced Materials",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "26bdbce6-22e6-49f4-b439-687265f54cdf",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 2,
+      "action": -1,
+      "textDescription": "<p><strong>Requirements</strong> You are wielding a shield in one or more hands.</p>\n<p><strong>Frequency</strong> once per minute</p>\n<hr>\n<p>You have become so accustomed to wielding a shield while casting your spells that you can occasionally reach quickly into a pouch with your shield hand. You draw a scroll or wand into the hand that is wielding your shield and may Cast the Spell from the retrieved item (spending actions to do so as normal). You cannot Raise the Shield as long as the scroll or wand is in this hand.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Arcana||Nature||Occultism||Religion": 4
+      }
+    },
+    {
+      "id": "2b98a85e-0b0e-4b5c-86ec-2c5007d4617e",
+      "name": "Heavy Shield Specialization",
+      "reqFeats": [
+        "GENERAL_Shield Block"
+      ],
+      "textDescription": "<p>You gain access to Bulwark Shield and Shoving Shield.</p>",
+      "traits": "Common, General, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "timestamp": "1660751353828",
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "bb68e82f-da3a-4e84-94b3-b6ec4150d3d2",
+          "reference": "ab887913-9db8-4ab1-84cc-f707afb4d2f1"
+        },
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "c419e8de-cbef-4010-bb5e-8a5c0ca194d8",
+          "reference": "031f8157-031e-4ff8-b7f5-0c768fa11e3e"
+        }
+      ],
+      "uniqueIdentiier": "2b98a85e-0b0e-4b5c-86ec-2c5007d4617e",
+      "level": 1
+    },
+    {
+      "id": "63cf88d4-3180-4409-be4b-fdd99e54958e",
+      "name": "Medium Shield Specialization",
+      "reqFeats": [
+        "GENERAL_Shield Block"
+      ],
+      "textDescription": "<p>You gain access to Aiding Shield and Covering Shield.&nbsp;</p>",
+      "traits": "Common, General, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "timestamp": "1660751353829",
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "03ce2a75-5b85-427e-893e-cc57fe8ad979",
+          "reference": "181df81f-2c6f-4f82-9c72-500aef388282"
+        },
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "5ef971ff-e472-43bc-a928-708c6cc7b087",
+          "reference": "ee60242a-a307-46dc-8a1a-537d4d1fa4e7"
+        }
+      ],
+      "uniqueIdentiier": "63cf88d4-3180-4409-be4b-fdd99e54958e",
+      "level": 1
+    },
+    {
+      "uniqueIdentiier": "038a09e2-a724-4115-b454-d9c456daf726",
+      "name": "Shield Smash",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "038a09e2-a724-4115-b454-d9c456daf726",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 2,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements </strong>You are wielding a shield.</p>\n<hr />\n<p>You quickly raise up your shield and bash your target, dazing them, and leaving yourself open for a moment. Choose an adjacent foe and attempt an Athletics check against the target's Reflex DC.</p>\n<p>&nbsp;</p>\n<p><strong>Critical Success</strong> The target is&nbsp; Stupefied 2 for 1 minute, and you Raise a Shield. The target can spend an action with the concentrate trait to end this effect after 1 round has passed.</p>\n<p><strong>Success </strong>The target is stupefied 1 for 1 round, and you Raise the Shield.</p>\n<p><strong>Failure</strong> You Raise the Shield.</p>\n<p><strong>Critical Failure</strong> You lose your grip on the shield, or its fastenings come loose. You Release the shield.</p>",
+      "traits": "Common, Attack, Manipulate, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Athletics": 4
+      }
+    },
+    {
+      "uniqueIdentiier": "d53a9247-45b7-4d68-b144-228dc088e56b",
+      "name": "Seasoned Shield Warrior",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "d53a9247-45b7-4d68-b144-228dc088e56b",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 1,
+      "textDescription": "<p>You are so accustomed to traveling with your shield ready to go at a moment's notice, you no longer even notice its bulk. If you are wearing or carrying only one shield, treat the bulk of that shield as 2 less for the purpose of calculating your encumbrance. If the shield has 2 or less bulk, its bulk is treated as negligible. If you are&nbsp; wearing or carrying more than one shield, choose one shield to receive this bonus. This does not change the actual bulk or the category of the shield.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Survival": 2
+      }
+    },
+    {
+      "uniqueIdentiier": "e01b37a2-d002-42e3-8f01-9bf168f64b51",
+      "name": "Shield Historian",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "e01b37a2-d002-42e3-8f01-9bf168f64b51",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 2,
+      "textDescription": "<p>You have made a study of shields and their usage historically and in different cultures and societies. When you attempt a check to Impersonate a person or role that typically carries a shield, whether for functional use or decoratively, you may use Society instead of Deception. If you have at least 1 hour to prepare, you gain a +1 circumstance bonus on this check.</p>\n<p>Additionally when you attempt a Recall Knowledge check related to shields, shield usage, or to identify any creature who is wielding a shield, you may use Society for the check regardless of what the normal skill would be, and you gain a +1 circumstance bonus on the&nbsp; check.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Society": 4
+      }
+    },
+    {
+      "uniqueIdentiier": "f989ae8d-33d0-488a-84af-52e409e43805",
+      "name": "Shield Drum",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "f989ae8d-33d0-488a-84af-52e409e43805",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "textDescription": "<p>You have mastered the art of using your shield as if it were a drum, finding different tones across the face of the shield, and striking it with your hand or weapon to make music. While you are wielding a shield, it counts as a musical instrument. If your shield has a shield potency rune inscribed on it, it counts as a Maestro's Instrument (Lesser). If the shield potency rune is +2, it counts as a Maestro's Instrument (Moderate), and if the shield potency rune is +3, it&nbsp; counts as a Maestro's Instrument (Greater).</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Performance": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "05a543b8-7c15-45a4-a351-94ffc7f9bf60",
+      "name": "Screening Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "05a543b8-7c15-45a4-a351-94ffc7f9bf60",
+      "reqFeats": [],
+      "reqSpecials": [],
+      "level": 7,
+      "textDescription": "<p>You use the size of your shield to cover the movements of your other hand. When you Palm an Object while you are wielding a shield and your other hand is free, you may palm larger objects than you normally could. If you are wielding a light shield, you may Palm an Object up to light bulk, and if you are wielding a medium or heavy shield you may Palm an Object up to 1 bulk.</p>",
+      "traits": "Common, General, Skill, 3rd Party",
+      "timestamp": 1659476410853,
+      "hashMapRequiredProficiences": {
+        "Thievery": 6
+      }
+    },
+    {
+      "uniqueIdentiier": "d427fb1c-bad6-4d8b-8499-82f23fe69f27",
+      "name": "Puppetmaster",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "d427fb1c-bad6-4d8b-8499-82f23fe69f27",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "ed3d43a7-2dc9-40a9-9dfe-99eda24ad6e3"
+      ],
+      "reqSpecials": [],
+      "level": 14,
+      "textDescription": "<p>Your precision with manipulating shadows reaches new depths. You may now use Shadow Puppet at will, instead of once per hour, and you no longer have to be in dim light or darkness. Additionally, your shadow puppets become more durable. Instead of being destroyed upon being hit or failing a saving throw, your puppets have a number of Hit Points equal to half your current Hit Point total when you use the ability. You cannot have more than one Shadow Puppet at any time; if you create a new one while you already have one, the previous one is Dismissed.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "9af48c3a-2129-4d86-90a0-dfa4d5a7c603",
+      "name": "Scourging Light",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "9af48c3a-2129-4d86-90a0-dfa4d5a7c603",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "baef1716-cbc0-4024-ba54-9f42c18a811f"
+      ],
+      "reqSpecials": [],
+      "level": 14,
+      "textDescription": "<p>Your Coruscating Beam penetrates foes and eats away at them long after it has struck them. Any creature that takes damage from your Coruscating Beam also takes [[/r 4d6 persistent fire ]] Persistent Fire Damage. If you have the Blazing Shield feat and the creature has persistent fire damage from that effect, this effect deals [[/r 6d6 persistent fire ]] Persistent Fire Damage instead. Your Coruscating Beam and any persistent fire damage that results from it ignores up to 10 points of fire resistance.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "dc8fdaf4-e89b-4b00-831a-13bf36a6662f",
+      "name": "Tumble Guard",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "dc8fdaf4-e89b-4b00-831a-13bf36a6662f",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "textDescription": "<p>You use your shield to brace your tumbles and defend yourself at the same time. When you Tumble Through you may add your shield's item bonus to attacks as a bonus to your Acrobatics check. Additionally, you gain a +2 circumstance bonus to AC against attacks triggered by your movement while Tumbling Through. If your shield is raised while you Tumble Through, this bonus increases to +4. If you are legendary in Acrobatics, on a critical success you do not treat enemies' spaces as difficult terrain.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Skill, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "04545e29-7eef-4f69-9af9-d96f06d44632",
+      "name": "Brilliant Corona",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "04545e29-7eef-4f69-9af9-d96f06d44632",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 8,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements</strong> You are wielding a heavy shield and you are in bright light.</p>\n<hr>\n<p>You hunker down behind your shield and use your understanding of light to bend and scatter it around yourself, making it difficult for others to see you. You have the immobilized condition until the end of your next turn. You Raise the Shield, Take Cover, and you are considered Hidden from all creatures that rely on sight as their only precise sense until the end of your next turn.</p>\n<p>If you spend three actions on this activity, all creatures adjacent to you are Concealed&nbsp;by the light as well.</p>\n<p>If you have the Mirror Darkly feat, you may choose to instead surround yourself and possibly your allies with shadow instead of light. If you do, this ability loses the light trait and gains the darkness and shadow traits, and it can be used in dim light or darkness, but it otherwise functions the same as the light version.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Light, Visual, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "75697128-1fe6-4deb-a538-37cb9844a5dc",
+      "name": "Shield Maven Dedication",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "75697128-1fe6-4deb-a538-37cb9844a5dc",
+      "reqFeats": [
+        "GENERAL_Shield Block",
+        "0c1b80b7-8f88-4699-b671-e6401c9ecb75||63cf88d4-3180-4409-be4b-fdd99e54958e"
+      ],
+      "reqSpecials": [],
+      "level": 2,
+      "textDescription": "<p>You move your body and your shield around the field of combat in equal measure. Any light or medium shield you wield gains the thrown property with a range increment of 20 feet. You gain the Shield Ricochet Stance, which functions as the fighter feat Ricochet Stance but can only be used with light or medium shields.</p>\n<hr>\n<p><strong>Additional Feats:</strong></p>\n<p><strong>4th&nbsp;</strong>Mobility, Reactive Shield</p>\n<p><strong>6th&nbsp;</strong>Far Throw, Barreling Charge</p>\n<p><strong>10th&nbsp;</strong>Quick Shield Block</p>\n<p><strong>12th&nbsp;</strong>Ricochet Feint&nbsp;</p>\n<p>&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Dedication, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {},
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "c8ef2c9b-8fa0-40f2-9b1e-d54a5b9a7c11",
+          "reference": "845555bb-e242-4317-8a83-20fd00e67342"
+        }
+      ]
+    },
+    {
+      "uniqueIdentiier": "2b16cf5c-36ee-456b-aae4-902e6ba2b1d8",
+      "name": "Reforge Mirror",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "2b16cf5c-36ee-456b-aae4-902e6ba2b1d8",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 16,
+      "action": 1,
+      "textDescription": "<p>Even if your mirror is shattered, you may reforge it with a casual thought, pulling the shattered pieces back into place as if nothing had happened. You repair your Mirror adjustment completely, even if it was destroyed. This does not repair the shield.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "15ad893c-8b4c-4f6c-b7f0-d35810f428d4",
+      "name": "Practiced Distraction",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "15ad893c-8b4c-4f6c-b7f0-d35810f428d4",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 8,
+      "action": 1,
+      "textDescription": "<p>The way light and shadow move and reflect has become ingrained in your thinking, to the point that you can defend yourself with your shield even as you use its mirror to distract your foes. You Raise a Shield with your Mirror Shield, and then Feint or Create a Diversion.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "4f9ccb80-9f5f-4f8e-ad3c-3a0bbe36c6ad",
+      "name": "Medium Shield Tricks",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "4f9ccb80-9f5f-4f8e-ad3c-3a0bbe36c6ad",
+      "reqFeats": [
+        "ARCHETYPE_Spell Trickster Dedication",
+        "228533d6-9cff-47d1-82d7-3d122b1241bf",
+        "ability to cast shield cantrip"
+      ],
+      "reqSpecials": [],
+      "level": 8,
+      "textDescription": "<p>You can now add density to your magical shield, and can use it to cover an ally's escape or aid them. You are considered to be wielding either a medium shield or a light shield (your choice) while your Shield cantrip is in effect, and you gain the ability to use Aiding Shield or Covering Shield during that time if you choose medium shield. This does not change other bonuses normally granted by your shield cantrip.</p>\n<p>Once you have used one of these reactions or Shield Block, the spell ends and you can't cast shield again for 10 minutes. You may recast shield during this time by spending a focus point. If you do, the effect that prevents you from casting shield ends.&nbsp;</p>",
+      "traits": "Common, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "a1416aaf-ef9f-40cf-999d-a7b728c35590",
+      "name": "Throat Smash",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "a1416aaf-ef9f-40cf-999d-a7b728c35590",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "action": 1,
+      "textDescription": "<p>You aim for one of the weakest parts of an enemy's body, not just to hurt them but to prevent them from calling out for help or casting spells. Make a melee Strike, or a ranged Strike against a creature within the first range increment of your shield. On a successful attack roll, the creature must attempt a Fortitude save against your class DC. If the Strike was a critical success, treat the result of this save as one degree worse.</p>\n<hr>\n<p><strong>Critical Success&nbsp;</strong>The creature is unaffected</p>\n<p><strong>Success</strong> The creature cannot cast spells with the concentrate trait for 1 round.</p>\n<p><strong>Failure&nbsp;</strong>The creature cannot speak or use actions with the auditory trait for 1 round. This prevents it from casting spells that have the concentrate trait.</p>\n<p><strong>Critical Failure</strong> As failure, except the duration is 1 minute.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "34638aa0-2e27-4604-92b3-1966ed46807f",
+      "name": "Penetrating Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "34638aa0-2e27-4604-92b3-1966ed46807f",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 16,
+      "action": 2,
+      "textDescription": "<p>You can wield your shield with such force that the cutting edge can shatter almost any defense. Make a Strike with your shield. It bypasses all of the target's resistances. If the target has Hardness, the Strike treats the Hardness as if it were half its normal value.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "a4696cf8-082a-44c0-bb35-918ccd8e3307",
+      "name": "Blinding Light",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "a4696cf8-082a-44c0-bb35-918ccd8e3307",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "action": 0,
+      "textDescription": "<p><strong>Requirements</strong> You have your Mirror Shield raised, and you are in bright light.</p>\n<p><strong>Trigger</strong> An ally attempts an attack against an enemy within 30 feet of you but hasn't rolled yet.</p>\n<hr>\n<p>You quickly change the angle of your Mirror Shield to shine a light in an enemy's eyes right as your ally attacks them. The target is Off-Guard to the attack.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Light, Visual, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "9a717f5f-3265-4745-b7d7-5e32e3c7c234",
+      "name": "Mirror Darkly",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "9a717f5f-3265-4745-b7d7-5e32e3c7c234",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "a4696cf8-082a-44c0-bb35-918ccd8e3307||50ce936a-7e17-4883-a9be-fc5b5949fc2b"
+      ],
+      "reqSpecials": [],
+      "level": 6,
+      "textDescription": "<p>Your Mirror Shield becomes imbued with essence from the plane of shadow, and you start down a path of exploring the darker aspects of your gift. If you have the Flickering Feint feat, you still gain the circumstance bonus to Feint and Create a Diversion from that feat even when you are in dim light or darkness.</p>\n<p>If you have the Blinding Light feat, you may use it when you are in dim light or darkness. When you do, it loses the light trait and gains the shadow and darkness trait, and instead of shining light into their eyes to blind them, you reflect shadow essence that affects even creatures with low-light vision and darkvision.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "9ca688cd-0537-461d-be2a-411fa0a3c2d1",
+      "name": "Born in the Light",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "9ca688cd-0537-461d-be2a-411fa0a3c2d1",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "Cannot have Mirror Darkly"
+      ],
+      "reqSpecials": [],
+      "level": 18,
+      "action": 0,
+      "textDescription": "<p>You are perpetually bathed in light. A 30-foot emanation of bright light surrounds you at all times, though you can Dismiss this effect, and reactivate it with a single action that has the concentrate trait. This effect functions as a 9th-rank Light spell. You gain access to the following reaction. You gain an additional reaction each round that can only be used to take this reaction.</p>\n<hr>\n<p><strong>Trigger</strong> a creature damages you or an ally that is within your light emanation, and the creature is also in your light emanation</p>\n<p><strong>Effect</strong> If this was triggered when you took damage, you may target either yourself or the creature that damaged you. If this was triggered by an ally taking damage, you may target either that ally or the creature that damaged them. If you target the creature who dealt damage, a pure beam of heaven's judging light blasts the target dealing [[/r 5d12]] fire or vitality damage (your choice) with a basic Reflex save. If you target yourself or an ally, the target is bathed in heaven's soothing light and has [[/r 5d12]] Hit Points healed. This is a vitality healing effect.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "559b633c-b1e3-456b-96a0-16a9e5282e77",
+      "name": "Thrown Shield Block",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "559b633c-b1e3-456b-96a0-16a9e5282e77",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 14,
+      "action": 0,
+      "textDescription": "<p><strong>Requirements&nbsp;</strong>You have a light or medium shield raised.</p>\n<p><strong>Trigger</strong> An enemy hits an ally within the first range increment of your shield's thrown property with a physical attack.</p>\n<hr>\n<p>You can throw your shield with so much precision that you can use it to absorb some of the power of an attack made against one of your allies. You use your Shield Block reaction to reduce the damage that your ally takes from the attack.</p>\n<p>If you are in Shield Ricochet Stance or the shield has a Returning rune applied to it, the shield returns to the hand that threw it after this reaction, but it is no longer raised. If it does not, it falls in a square of your choosing that is adjacent to your ally.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+      "name": "Mirror Warrior Dedication",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+      "reqFeats": [
+        "GENERAL_Shield Block"
+      ],
+      "reqSpecials": [],
+      "level": 2,
+      "textDescription": "<p>You have learned the basics of using a mirror in combat. Choose a shield; that shield gains the Mirror Shield Adjustment and is considered your Mirror Shield. You may still only have one adjustment on your shield as normal. You may choose a different shield to be your Mirror Shield during your daily preparations. If you use your Mirror's inherent reaction, it does not fall off, but you still cannot use that reaction again until you have succeeded on a Repair action on the shield. All of your Mirror Warrior feats and abilities depend upon this Mirror; if it is broken or destroyed, you cannot use any of these abilities. You gain a new mirror for your Mirror Shield, or repair the existing one, each day during your daily preparations.</p>\n<p>When you reach 8th level, your Mirror adjustment becomes an Improved Mirror Shield Adjustment.</p>\n<p>You gain access to the Directed Shatter action.</p>\n<hr>\n<p><strong>Additional Feats</strong></p>\n<p><strong>4th&nbsp;</strong>Goading Feint&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Dedication, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {
+        "Crafting": 2
+      },
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "f1b9c1a8-6c5c-45cc-9e15-4c9c3c7d8b21",
+          "reference": "4f9945a1-bfa2-40cf-b269-0dbebf18e039"
+        }
+      ]
+    },
+    {
+      "uniqueIdentiier": "b1a03d34-8daa-4b26-a890-586cdeeb8f48",
+      "name": "Acrobatic Shield Flurry",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "b1a03d34-8daa-4b26-a890-586cdeeb8f48",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 10,
+      "action": 1,
+      "textDescription": "<p><strong>Requirements</strong> You are in Shield Ricochet Stance</p>\n<hr>\n<p>Your mastery of your shield's dynamics allows you to bounce it off of a single target multiple times in a quick series of attacks. Make two Strikes with your shield against one creature within the first range increment of your shield.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Flourish, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "50ce936a-7e17-4883-a9be-fc5b5949fc2b",
+      "name": "Flickering Feint",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "50ce936a-7e17-4883-a9be-fc5b5949fc2b",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "textDescription": "<p>You shine bright reflections into your enemies' eyes when you are distracting them to enhance the effect. As long as you are in bright light, you gain a +1 circumstance bonus to attempts to Feint or Create a Diversion. If you have an Improved Mirror adjustment on your Mirror Shield, this bonus increases to +2.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Skill, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "0752d445-5dd7-45d4-95d5-e2f0775083a3",
+      "name": "Blazing Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "0752d445-5dd7-45d4-95d5-e2f0775083a3",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 12,
+      "textDescription": "<p><strong>Requirements</strong> You are in bright light.</p>\n<hr>\n<p>When you are in bright light you always position your shield to reflect light at anyone who attacks you up close. Once per turn when an enemy attempts a melee attack against you, you reflect focused light to burn them. The creature takes <span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">[[/r 2d6 persistent fire ]] Persistent Fire Damage.&nbsp;</span></p>",
+      "traits": "Uncommon, Archetype, Fire, Light, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "57d406bb-2f3a-4f9e-bdf4-d5cf8ea975f2",
+      "name": "Born to Darkness",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "57d406bb-2f3a-4f9e-bdf4-d5cf8ea975f2",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "9a717f5f-3265-4745-b7d7-5e32e3c7c234"
+      ],
+      "reqSpecials": [],
+      "level": 18,
+      "action": 0,
+      "textDescription": "<p>You are perpetually cloaked in shadow. A 30-foot emanation of darkness surrounds you at all times, though you can Dismiss this effect, and reactivate it with a single action that has the concentrate trait. This effect functions as a 9th-rank Darkness spell. You gain access to the following reaction. You gain an additional reaction each round that can only be used to take this reaction.</p>\n<hr>\n<p><strong>Trigger</strong> A creature enters your darkness emanation</p>\n<p><strong>Effect</strong> Tendrils of darkness leap out faster than the eye can follow to lash the target in place. Make a Grapple check against the triggering creature without needing a free hand and regardless of their size as long as they are fully within your darkness emanation. If the triggering creature does not fully enter your darkness emanation you may still use this reaction with a -2 circumstance penalty on the check. You may use your Athletics skill for this check, or your highest spell attack modifier, whichever is higher.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "228533d6-9cff-47d1-82d7-3d122b1241bf",
+      "name": "Light Shield Tricks",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "228533d6-9cff-47d1-82d7-3d122b1241bf",
+      "reqFeats": [
+        "ARCHETYPE_Spell Trickster Dedication",
+        "ability to cast shield cantrip"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "textDescription": "<p>You have learned to quickly move your magical shield to disrupt foes and even intercept projectiles that would hit your allies. You are considered to be wielding a light shield while your Shield cantrip is in effect, and you gain the ability to use Disrupting Shield and Intercepting Shield during that time. Once you have used one of these reactions or Shield Block, the spell ends and you can't cast shield again for 10 minutes.&nbsp;</p>",
+      "traits": "Common, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "30b91c9d-c93a-40e4-b4a5-c8e8ff2be8c2",
+      "name": "Chain Bouncing Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "30b91c9d-c93a-40e4-b4a5-c8e8ff2be8c2",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc",
+        "ec532414-cc66-4567-a484-a975390c1e12"
+      ],
+      "reqSpecials": [],
+      "level": 8,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements</strong> You are in Shield Ricochet Stance</p>\n<hr>\n<p>You can calculate the trajectory of a ricocheting shield so accurately, you can bounce it off of multiple targets in a single throw. You make a Strike using the rules of Bouncing Shield, but in addition to the primary target, you may also Strike up to two additional targets, as long as they are each within the first range increment of the shield as measured from the most recently struck target. Use the same multiple attack penalty for each of these Strikes. The shield returns to you after the last Strike. If any strike is a critical failure, you cannot make any further Strikes with this ability and the shield returns to you.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "0ccb8a7b-3c9e-4eb3-a089-dc77a703b7ac",
+      "name": "Heavy Shield Tricks",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "0ccb8a7b-3c9e-4eb3-a089-dc77a703b7ac",
+      "reqFeats": [
+        "ARCHETYPE_Spell Trickster Dedication",
+        "4f9ccb80-9f5f-4f8e-ad3c-3a0bbe36c6ad",
+        "ability to cast shield cantrip"
+      ],
+      "reqSpecials": [],
+      "level": 12,
+      "textDescription": "<p>You can now create a truly massive magical shield, and can use it to block large explosions or shove enemies around the battlefield. You are considered to be wielding either a heavy, medium, or light shield (your choice) while your Shield cantrip is in effect, and you gain the ability to use Bulwark Shield and Shoving Shield during that time if you choose heavy shield. This does not change other bonuses normally granted by your shield cantrip. Once you have used one of these reactions or Shield Block, the spell ends and you can't cast shield again for 10 minutes. You may recast shield during this time by spending a focus point. If you do, the effect that prevents you from casting shield ends.</p>\n<p>You may cast shield as a two-action activity. If you do so, you Take Cover behind your shield to gain an additional +2 circumstance bonus to AC (for a total of a +3 circumstance bonus to AC).&nbsp;</p>",
+      "traits": "Common, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "baef1716-cbc0-4024-ba54-9f42c18a811f",
+      "name": "Coruscating Beam",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "baef1716-cbc0-4024-ba54-9f42c18a811f",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "reqSpecials": [],
+      "level": 10,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements</strong> You are not in dim light or darkness.</p>\n<p><strong>Frequency</strong> once per hour</p>\n<hr>\n<p>Your entire shield is lit up from a light source and you reflect that beam in a line that burns and blinds your enemies. The light deals [[/r 8d6]] fire damage in a 60-foot line. Each creature in the area must attempt a Reflex saving throw against the higher of your class DC or spell DC. Increase the damage by 2d6 for every 2 levels after 10th.</p>\n<hr>\n<p><strong>Critical Success</strong> The triggering creature is unaffected.</p>\n<p><strong>Success</strong> The creature takes half damage and is Dazzled for 1 round.</p>\n<p><strong>Failure</strong> The creature takes full damage and is Blinded for 1 round</p>\n<p><strong>Critical Failure</strong> The creature takes double damage and is Blinded for 1 minute.</p>\n<p>Effect: Coruscating Beam Expended&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Fire, Light, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "ec532414-cc66-4567-a484-a975390c1e12",
+      "name": "Bouncing Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "ec532414-cc66-4567-a484-a975390c1e12",
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "reqSpecials": [],
+      "level": 4,
+      "action": 1,
+      "textDescription": "<p><strong>Requirements</strong> Your are in Ricochet Stance</p>\n<hr>\n<p>You can attack creatures behind cover and even around walls by bouncing your shield off of a solid object at the correct angle to avoid an obstacle. Choose a point on a solid object within your shield's first range increment, then choose a target within your shield's first range increment from that point.</p>\n<p>You must be aware of your target's location, but do not have to have line of effect to the target. If you cannot see the target, you must make a DC 11 flat check as if the target were hidden. If the point you choose would create a path for your shield that would bypass the target's cover, it does not benefit from cover for this attack. Make a Strike against the target with your shield. The shield returns to your hand after the Strike is complete.&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "d6bde5e9-085f-477a-8d60-1d06981fd42b",
+      "name": "Glimmering Mirror",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "d6bde5e9-085f-477a-8d60-1d06981fd42b",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "a4696cf8-082a-44c0-bb35-918ccd8e3307||50ce936a-7e17-4883-a9be-fc5b5949fc2b"
+      ],
+      "reqSpecials": [],
+      "level": 6,
+      "textDescription": "<p>Your Mirror Shield retains the light that it reflects, allowing you to release that light wherever you desire. You may cast the Light cantrip at will, heightened based on your level as normal. When you use the Blinding Light reaction or you succeed on an attempt to Feint or Create a Diversion while benefiting from Flickering Feint, you may cast <em>light</em> as a free action.</p>\n<p>When cast this way, you may also target an enemy creature in addition to the normal targets of the&nbsp;<em>light</em> cantrip. When you do so, the target is bathed in light and must make a Will save against the better of your class DC or spell DC. On a failure, it cannot benefit from the concealed condition, and if it is hidden, the flat check to target the creature is reduced to DC 5. On a critical failure, the target cannot benefit from the concealed or hidden conditions. This effect lasts for 1 minute.</p>\n<p>Effect: Glimmering Mirror Light&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "ed3d43a7-2dc9-40a9-9dfe-99eda24ad6e3",
+      "name": "Shadow Puppet",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "ed3d43a7-2dc9-40a9-9dfe-99eda24ad6e3",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "9a717f5f-3265-4745-b7d7-5e32e3c7c234"
+      ],
+      "reqSpecials": [],
+      "level": 10,
+      "action": 2,
+      "textDescription": "<p><strong>Requirements</strong> You are in dim light or darkness.</p>\n<p><strong>Frequency</strong> once per hour</p>\n<hr>\n<p>Your understanding of shadow energy increases, and you learn to blend shadow and light to create a shadow puppet from the reflection of your shield. You cast Illusory Creature&nbsp;as a 4th-rank spell, except that it has a range of 100 feet instead of the normal range, and it does not have the concentrate trait when cast this way.</p>\n<p>Instead of the normal way to Sustain, you Sustain by spending an action to Raise a Shield. When you Raise a Shield for this purpose, it does not trigger any other feats or abilities that would otherwise trigger when you Raise a Shield. As you increase in level, so does your Shadow Puppet. For every 2 levels after 10th, increase the spell rank of&nbsp;<em>illusory creature</em> when used this way by 1.</p>\n<p>Effect: Shadow Puppet Expended&nbsp;</p>",
+      "traits": "Uncommon, Archetype, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "uniqueIdentiier": "506f140b-5492-4a88-98d6-79cfd8d61d2f",
+      "name": "Leaking Darkness",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "id": "506f140b-5492-4a88-98d6-79cfd8d61d2f",
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79",
+        "9a717f5f-3265-4745-b7d7-5e32e3c7c234"
+      ],
+      "reqSpecials": [],
+      "level": 12,
+      "textDescription": "<p><strong>Requirements</strong> You are in dim light or darkness.</p>\n<hr>\n<p>Your shield reflects the shadows around you to envelop your enemies. Once per turn when an enemy attempts a melee attack against you, the shadows reflected from your shield reach out to the creature's eyes and inflict the Dazzled condition on the enemy for 1 minute. The creature must attempt a Reflex save against the better of your class DC or spell DC, and they ignore this condition on a successful save. On a critical failure, they are Blinded instead. Either condition applies to the attack that triggered this effect. If the creature already has the dazzled condition, treat their saving throw as one degree worse. Once an enemy has failed or critically failed their saving throw against this effect, it cannot trigger again for 1 minute.</p>\n<p>Effect: Leaking Darkness Expended&nbsp;</p>",
+      "traits": "Uncommon, Archetype, Darkness, Shadow, 3rd Party",
+      "timestamp": 1659476410850,
+      "hashMapRequiredProficiences": {}
+    },
+    {
+      "id": "7513963f-3649-46fa-8878-c4de39203bea",
+      "name": "Barreling Charge (Shield Maven Dedication)",
+      "level": 6,
+      "action": 2,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "<strong>Prerequisites</strong> trained in Athletics<br>You rush forward, moving enemies aside to reach your foe. You Stride, attempting to move through your enemies' spaces and make a melee Strike. Roll an Athletics check and compare the result to the Fortitude DC of each creature whose space you attempt to move through during your Stride, moving through its space on a success but ending your movement before entering its space on a failure. You can use Barreling Charge to Burrow, Climb, Fly, or Swim instead of Stride, as long as you have the corresponding movement type.",
+      "traits": "Flourish, Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "hashMapRequiredProficiences": {
+        "Athletics": 2
+      },
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "BARBARIAN_Barreling Charge"
+        }
+      ]
+    },
+    {
+      "id": "77ca70f4-9571-4f10-8678-308bace5a15e",
+      "name": "Mobility (Shield Maven Dedication)",
+      "level": 4,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "You move in a way that denies your enemies the opportunity to retaliate. When you take a Stride action to move half your Speed or less, that movement does not trigger reactions. You can use Mobility when Climbing, Flying, or Swimming instead of Striding if you have the corresponding movement type.",
+      "traits": "Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "ROGUE_Mobility"
+        }
+      ]
+    },
+    {
+      "id": "884fba00-8039-4bb0-91b1-b4ac7051163c",
+      "name": "Quick Shield Block (Shield Maven Dedication)",
+      "level": 10,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "You can block with your shield instinctively. At the start of each of your turns, you gain an additional reaction that you can use only to perform a Shield Block.",
+      "traits": "Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "CHAMPION_Quick Block"
+        }
+      ]
+    },
+    {
+      "id": "14707ad5-46b0-468d-bb82-25fc7fd3ed27",
+      "name": "Reactive Shield (Shield Maven Dedication)",
+      "level": 4,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "<strong>Requirements</strong> You are wielding a shield.<br>Trigger An enemy hits you with a melee Strike.<br>You can snap your shield into place just as you would take a blow, avoiding the hit at the last second. You immediately use the Raise a Shield action and gain your shield’s bonus to AC. The circumstance bonus from the shield applies to your AC when you’re determining the outcome of the triggering attack.",
+      "traits": "Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "FIGHTER_Reactive Shield"
+        }
+      ]
+    },
+    {
+      "id": "38ea09f0-ae3f-40a6-aec9-f8f4519387df",
+      "name": "Ricochet Feint (Shield Maven Dedication)",
+      "level": 12,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "<strong>Prerequisites</strong> Shield Ricochet Stance<br>While in Ricochet Stance, you can bounce a thrown weapon off a foe to distract them. You can attempt a Feint against a creature within the first range increment of a thrown weapon you are wielding, rather than only creatures within your melee reach.",
+      "traits": "Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "ROGUE_Ricochet Feint"
+        }
+      ]
+    },
+    {
+      "id": "aecffb7a-ed4c-437e-ba4c-86dbbe624f4d",
+      "name": "Far Throw (Shield Maven Dedication)",
+      "level": 6,
+      "reqFeats": [
+        "75697128-1fe6-4deb-a538-37cb9844a5dc"
+      ],
+      "textDescription": "When you Strike with a thrown weapon, you take only a -1 penalty for each additional range increment between you and the target, rather than a -2 penalty.",
+      "traits": "Shield Maven, Archetype, 3rd Party",
+      "src": "Everything Shields",
+      "databaseID": 1,
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 2,
+          "string0": "ROGUE_Far Throw"
+        }
+      ]
+    },
+    {
+      "id": "69a65e44-f827-4898-9b6a-764b72f2f07d",
+      "name": "Goading Feint (Mirror Warrior Dedication)",
+      "level": 4,
+      "reqFeats": [
+        "ba1c1492-4be9-473f-aae8-6942f1a81b79"
+      ],
+      "textDescription": "<p>When you trick a foe, you can goad them into overextending their next attack. On a Feint, you can use the following success and critical success effects instead of any other effects you would gain when you Feint; if you do, other abilities that adjust the normal effects of your Feint no longer apply. You can choose whether to use the Goading Feint benefits or the normal benefits each time you Feint a given foe.</p><p><br><strong>Critical Success</strong> The target takes a –2 circumstance penalty to all attack rolls against you before the end of its next turn.<br><strong>Success</strong> The target takes a –2 circumstance penalty to its next attack roll against you before the end of its next turn.<br></p>",
+      "traits": "Archetype, Mirror Warrior, 3rd Party",
+      "src": "Everything Shields",
+      "hashMapRequiredProficiences": {
+        "Deception": 2
+      },
+      "databaseID": 1,
+      "timestamp": "1660668097126",
+      "listCustomEffects": [
+        {
+          "effectType": 14,
+          "bonusType": 3,
+          "string0": "SWASHBUCKLER_Goading Feint",
+          "reference": "de9c39c3-c00d-4a8c-91c8-73a66b5c07c4"
+        }
+      ]
+    }
+  ],
+  "listCustomEquipment": [
+    {
+      "uniqueIdentiier": "80a9e508-f1bf-465f-adf7-be0c6d754139",
+      "name": "Ancestral Predator Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 20,
+      "traits": "Uncommon, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Stitched onto a leather face, painted, or lacquered on, you have created an image on the face of your shield that evokes an ancient fear from a specific group. Choose a type of creature that isn't typically mindless such as aberration, animal, astral, dragon, elemental, ethereal, fey, fiend, giant, humanoid, or monitor. You etch an image of an ancient foe for that type of creature on the face of your shield, and can brandish it to make yourself more intimidating. You gain a +1 circumstance bonus to all Intimidation checks made against creatures of the chosen type while you're wielding this shield. You may choose undead as your type, but consider that many undead are mindless and immune to all mental effects, including Intimidation.</p>"
+    },
+    {
+      "uniqueIdentiier": "5064d2a7-2d27-497b-886e-69094bf41835",
+      "name": "Bottled Firefly Swarm, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 16,
+      "price": 1600,
+      "traits": "Common, Conjuration, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>An enemy targets you with an attack.</p>\n<hr>\n<p>This bottle emits a buzzing sound that can only be heard if you hold it up to your ear. When you activate the bottle, a swarm of insects is released into the attacker's face. The creature is Blinded until the end of their turn and must attempt a flat check as normal to determine if the attack misses due to the target being hidden.</p>\n<p>The target is also Dazzled for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "3d5a46bc-b2c3-4267-8a19-a2cd45b0934d",
+      "name": "Adamantine Flake",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 8,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>You use the Shield Block reaction.</p>\n<hr>\n<p>This tiny fleck of adamantine can impart some of its incredible hardness to the shield it is attached to. When activated, it grants the attached shield a +2 item bonus to Hardness for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "b0c6778a-1481-492f-8ec6-c080058c4ffc",
+      "name": "Tree Sap",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 8,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f </span>command</p>\n<hr>\n<p>This waxed pouch contains thick tree sap. When activated, the face of your shield becomes incredibly sticky. For 1 round the shield gains the grapple trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "afa20a82-5496-465c-ba2c-826b0378b5d9",
+      "name": "Stone and Mortar",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 90,
+      "traits": "Common, Conjuration, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate </strong><span class=\"pf2-icon\">1</span> command</p>\n<hr>\n<p>A small piece of a brick with surrounding mortar that is wrapped in gold wire. When activated, you create a brick wall 3 feet tall, 1 foot thick, and 15 feet wide. The wall must be adjacent to you and centered on your square.</p>\n<p>The wall is difficult terrain for creatures moving through it, and it provides standard cover to anyone in its area or adjacent to it. It can potentially provide cover for creatures further away at the GM's discretion.</p>"
+    },
+    {
+      "uniqueIdentiier": "bf86963a-0611-492c-8518-f20410e17bc9",
+      "name": "Sentient Rune - Knowledgeable",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 15,
+      "price": 0,
+      "category": 8,
+      "traits": "Intelligent, 3rd Party",
+      "usage": "affixed-to-a-shield",
+      "description": "<p><strong>Perception</strong> +19; precise vision 60 feet, imprecise hearing 30 feet</p>\n<p><strong>Communication</strong> speech, telepathy with its wielder (Sylvan (living) or Necril (undead) and two other languages chosen when the rune is created)</p>\n<p><strong>Skills</strong> varies, see abilities; <strong>Int</strong> +5; <strong>Wis</strong> +3; <strong>Cha</strong> +2; <strong>Will</strong> +22</p>\n<hr>\n<p><strong>Knowledgeable</strong> The creator chooses three skills with Recall Knowledge actions, and two Lore skills. The rune is a master of those skills with a +26 bonus to checks with them. It is trained in other Recall Knowledge checks, with a +22 bonus.</p>\n<p><strong>Independent</strong> At the start of each of your turns, a shield etched with a knowledgeable true living/undead rune gains 1 action. It can use Share Knowledge, or prepare to Aid you with a Recall Knowledge check. If it prepares to Aid you, it gains a reaction usable only for that Aid.</p>\n<p><strong>Share Knowledge</strong> The shield attempts Recall Knowledge about an observed target. On a success or critical success it can immediately share the information. If the target is a creature and the shield identifies it, the shield points out a weak point; the first time you and each companion deal damage to that creature, you each deal an additional 1d6 precision damage.</p>"
+    },
+    {
+      "uniqueIdentiier": "5a0c96f4-6d12-412a-9d8f-b963f88fe95f",
+      "name": "Sentient Rune - Charismatic",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 15,
+      "price": 0,
+      "category": 8,
+      "traits": "Intelligent, 3rd Party",
+      "usage": "affixed-to-a-shield",
+      "description": "<p><strong>Perception</strong> +19; precise vision 60 feet, imprecise hearing 30 feet</p>\n<p><strong>Communication</strong> speech, telepathy with its wielder (Sylvan (living) or Necril (undead) and two other languages chosen when the rune is created)</p>\n<p><strong>Skills</strong> varies, see abilities; <strong>Int</strong> +2; <strong>Wis</strong> +3; <strong>Cha</strong> +5; <strong>Will</strong> +22</p>\n<hr>\n<p><strong>Charismatic</strong> The creator chooses Deception, Diplomacy, Intimidation, or Performance. The rune is a master of the chosen skill with a +26 bonus to checks with it, and trained in the other listed skills with a +22 bonus. It gains the corresponding ability: Create a Diversion and Feint (Deception), Bon Mot (Diplomacy), Demoralize (Intimidation), or Fascinate (Performance).</p>\n<p><strong>Independent</strong> At the start of each of your turns, a shield etched with a charismatic true living/undead rune gains 1 action. It can perform one of its skill-based actions, or prepare to Aid you with the chosen skill. If it prepares to Aid you, it gains a reaction usable only for that Aid.</p>\n<p><strong>Bon Mot</strong> <span class=\"pf2-icon\">1</span> The shield attempts a Diplomacy check to Bon Mot a creature as the skill feat. You suffer the penalty of a critical failure instead of the shield. If the target is affected, they may retort against you or the shield to remove the effect.</p>\n<p><strong>Create a Diversion</strong> <span class=\"pf2-icon\">1</span> The shield attempts a Deception check to Create a Diversion. On a success you become hidden to the target, which gains no circumstance bonus against later Create a Diversion attempts by the shield.</p>\n<p><strong>Demoralize</strong> <span class=\"pf2-icon\">1</span> The shield attempts an Intimidation check to Demoralize a creature. It takes no penalty for not sharing a language.</p>\n<p><strong>Fascinate</strong> <span class=\"pf2-icon\">1</span> The shield attempts a Performance check against the Will DC of a creature that can observe it. On a success or critical success, the target is fascinated as by the fascinated condition.</p>\n<p><strong>Feint</strong> <span class=\"pf2-icon\">1</span> The shield attempts a Deception check to Feint. On a success or critical success, the target is off-guard to you.</p>"
+    },
+    {
+      "uniqueIdentiier": "f16ce1cc-3131-4226-8433-47a11035d9d1",
+      "name": "Adamantine Flake, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 90,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>You use the Shield Block reaction.</p>\n<hr>\n<p>This tiny fleck of adamantine can impart some of its incredible hardness to the shield it is attached to. When activated, it grants the attached shield a +6 item bonus to Hardness for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "e12b95e6-96b1-4705-a55d-da0dcd785cd8",
+      "name": "Magnetic Token",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 40,
+      "traits": "Common, Evocation, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>command; <strong>Trigger&nbsp;</strong>You use Shield Block to reduce the damage from an attack made with a metal weapon.</p>\n<hr>\n<p>This token seems to shift position around the shield periodically and unpredictably. When activated you cause your shield to become magnetic. You may immediately attempt to Disarm the blocked weapon and you gain a +1 circumstance bonus to this check.</p>"
+    },
+    {
+      "uniqueIdentiier": "162fdecc-f2e2-4c23-852a-484d31ebb5ce",
+      "name": "Adamantine Flake, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 13,
+      "price": 460,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>You use the Shield Block reaction.</p>\n<hr>\n<p>This tiny fleck of adamantine can impart some of its incredible hardness to the shield it is attached to. When activated, it grants the attached shield a +10 item bonus to Hardness for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "63236bdf-fd25-4b0e-8f0a-d149c34072a9",
+      "name": "Interior Polish Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 50,
+      "traits": "Uncommon, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>You have used special alchemical agents to polish the interior of your shield to a reflective shine, giving you a partial view of what is happening behind you.</p>\n<p>You gain access to the following action, which can only be used one time. After you have used the action you must spend 1 minute cleaning the interior of your shield to be able to use it again. If someone uses the Repair action on your shield they can clean the shield during the repair.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"pf2-icon\">f</span>&nbsp;envision; <strong>Frequency</strong> see description; <strong>Trigger</strong> An enemy attacks you and you have the Off-Guard&nbsp;condition because they are flanking you or you are unaware of them. <strong>Effect</strong> You do not suffer the penalty of the off-guard condition until the end of the current turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "c1e2a5ab-731c-41b7-bf51-e9db75f2127a",
+      "name": "Mirror Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 1,
+      "price": 1,
+      "traits": "Uncommon, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A simple hand mirror that can be tied to a shield. You gain access to the following reaction, which causes the mirror to fall off of the shield when used. You may reattach the mirror to the shield as part of a Repair action, or by adding it to the shield again as normal. If you use the Shield Block reaction, or gain the benefits of the Shield Block reaction with this shield in response to a critical hit from an attack, this adjustment is destroyed and cannot be repaired.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> envision; <strong>Frequency</strong> see description <strong>Trigger</strong> You would be required to make a saving throw against an effect with the visual trait, but have not rolled yet. <strong>Effect</strong> You gain a +2 circumstance bonus to your saving throw against the triggering effect, and the mirror adjustment falls off of the shield.</p>\n<p>Effect: Mirror</p>"
+    },
+    {
+      "uniqueIdentiier": "e3f90dac-482f-488a-9072-a10e9809617d",
+      "name": "Bottled Firefly Swarm, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 12,
+      "traits": "Common, Conjuration, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>An enemy targets you with an attack.</p>\n<hr>\n<p>This bottle emits a buzzing sound that can only be heard if you hold it up to your ear. When you activate the bottle, a swarm of insects is released into the attacker's face. The creature is Dazzled until the end of their turn and must attempt a flat check as normal to determine if the attack misses due to concealment.</p>"
+    },
+    {
+      "uniqueIdentiier": "2e90d16a-df8d-4fdd-a72c-e29e4244e4ff",
+      "name": "Heartstone",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 160,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate </strong><span class=\"pf2-icon\">1</span> command</p>\n<hr>\n<p>This small dense stone is wrapped in wire. When activated, it spreads across the face of your shield and up the arm that wields it, protecting it and its wearer for as long as the stone holds up aginst attack. Your shield gains 5d6 + 10 temporary Hit Points and you gain half that amount.</p>"
+    },
+    {
+      "uniqueIdentiier": "9cc48d3e-b78a-4dfa-b182-48fe07fc5d0e",
+      "name": "Bottled Firefly Swarm, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 100,
+      "traits": "Common, Conjuration, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>An enemy targets you with an attack.</p>\n<hr>\n<p>This bottle emits a buzzing sound that can only be heard if you hold it up to your ear. When you activate the bottle, a swarm of insects is released into the attacker's face. The creature is Dazzled until the end of their turn and must attempt a flat check as normal to determine if the attack misses due to concealment.</p>\n<p>The creature must also pass a DC 25 Fortitude save or be dazzled for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "fea1672b-aebd-46af-955c-98091c751308",
+      "name": "Prismatic Crystal",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 12,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>You are targeted by, or in the area of an effect that deals acid, cold, electricity, fire, poison, or sonic damage.</p>\n<hr>\n<p>A small crystal that refracts light into its constituent colors, wrapped in a leather cord that can be tied to your shield. When activated, for 1 minute your shield transforms into an elemental version of the triggering damage type. During this effect, you may use your Shield Block reaction when you would take damage from the triggering damage type in addition to physical damage, and your shield is immune to the triggering damage type.</p>"
+    },
+    {
+      "uniqueIdentiier": "12c8d789-bb30-4fe2-8032-cc593ba17c32",
+      "name": "Barbed Edges Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 40,
+      "traits": "Common, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>You have added barbs around the edge of your shield's face that are particularly effective when used against creatures in very tight quarters. When you use the Escape action against a creature to remove the Grabbed, Immobilized, or Restrained condition and you do not roll a critical failure on the check, you also deal [[/r 2d6]] slashing damage to the creature.</p>"
+    },
+    {
+      "uniqueIdentiier": "f31cdde6-6202-47c4-a3ab-2274290bee6b",
+      "name": "Coat of Arms Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 20,
+      "traits": "Uncommon, Adjustment, Visual, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Stitched onto a leather face, painted, or lacquered on, a coat of arms can mean a great deal depending on whom you're addressing. It can lend weight to your words, the deals you make, and even the insults you throw. You gain a +1 circumstance bonus to Diplomacy checks while you are wielding the shield, as long as the coat of arms represents a faction that would be feared or respected by the target of the check, at the GM's discretion.</p>"
+    },
+    {
+      "uniqueIdentiier": "700910a5-41d2-4593-bf20-3693d4041593",
+      "name": "Adamantine Flake, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 18,
+      "price": 1600,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>You use the Shield Block reaction.</p>\n<hr>\n<p>This tiny fleck of adamantine can impart some of its incredible hardness to the shield it is attached to. When activated, it grants the attached shield a +14 item bonus to Hardness for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "ce5e8a28-98e5-4b4c-a252-66e2825b3355",
+      "name": "Shield Strap Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 1,
+      "price": 1,
+      "traits": "Common, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> applied to a light or medium shield</p>\n<hr />\n<p>You have attached a leather or chain strap to your shield that you can loop over your forearm or a shoulder. When you&nbsp;<span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">Release</span><span style=\"font-family: var(--font-primary); font-size: var(--font-size-14);\">&nbsp;your shield it doesn't fall to the ground and is considered to be worn. You may draw it as normal after Releasing it. The strap has a quick release, allowing you to still use actions and reactions that require throwing your shield, such as Interrupting Shield, but reattaching the strap is a three-action activity with the manipulate trait.</span></p>"
+    },
+    {
+      "uniqueIdentiier": "4bdf401f-eb81-495c-9e36-1172ac8b413e",
+      "name": "Bottled Firefly Swarm",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 1,
+      "price": 2,
+      "traits": "Common, Conjuration, Magical, Talisman, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f&nbsp;</span>envision;&nbsp;<strong>Trigger&nbsp;</strong>An enemy targets you with an attack.</p>\n<hr>\n<p>This bottle emits a buzzing sound that can only be heard if you hold it up to your ear. When you activate the bottle, a swarm of insects is released into the attacker's face. The creature is Dazzled for the triggering attack and must attempt a flat check as normal to determine if the attack misses due to concealment.</p>"
+    },
+    {
+      "uniqueIdentiier": "21d9b505-0ef0-4245-8a25-bb7bb5c860aa",
+      "name": "Shield Harness Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 105,
+      "traits": "Common, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> applied to a medium or heavy shield</p>\n<hr />\n<p>Your shield has been modified so that you can harness it firmly to your back when you are not actively wielding it. When you are wearing your shield instead of wielding it, you gain a +1 circumstance bonus to AC against attacks made against you if you are considered off-guard against the attack because you are flanked by another enemy. If you are hit by such an attack, you take the damage as normal. The shield also takes the damage but reduces it by its Hardness. If the shield is broken or destroyed, you no longer receive this benefit.</p>"
+    },
+    {
+      "uniqueIdentiier": "d35b7493-ea9c-4548-892e-e2b0dd0a5ab7",
+      "name": "Tree Sap, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 40,
+      "traits": "Common, Magical, Talisman, Transmutation, 3rd Party",
+      "usage": "affixed to a shield",
+      "description": "<p><strong>Activate&nbsp;</strong><span class=\"pf2-icon\">f </span>command</p>\n<hr>\n<p>This waxed pouch contains thick tree sap. When activated, the face of your shield becomes incredibly sticky. For 1 minute the shield gains the grapple trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "ea98d6a4-35bf-4a9f-9785-6001b313e5b1",
+      "name": "Shield Sheath Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 1,
+      "price": 1,
+      "traits": "Common, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>You have added a bracket or sheath to your shield that allows you to stow your weapon. A weapon sheath can contain a single one-handed weapon whose bulk cannot exceed the bulk of the shield. When you draw your shield, if you have a free hand and there is a weapon in the shield's weapon sheath, you may draw that weapon with the same interact action you use to draw the shield. Stowing a weapon in the sheath requires a single Interact action.</p>\n<p>This adjustment cannot be applied to a shield with the accessible trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "45720f24-c390-450e-929c-ef6c098e0755",
+      "name": "Improved Mirror Shield Adjustment",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 1000,
+      "traits": "Uncommon, Adjustment, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A mirror that is custom-fitted for your shield. You gain access to the following reaction. If you use the Shield Block reaction, or gain the benefits of the Shield Block reaction with this shield in response to a critical hit from an attack, this adjustment is broken and you cannot benefit from it until it has been repaired as part of a successful Repair action on the shield.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r </span>envision<span class=\"pf2-icon\">;&nbsp;</span><strong>Frequency</strong> once per minute; <strong>Trigger</strong> You are targeted by an effect with the visual trait; <strong>Effect</strong> You&nbsp;gain a +2 circumstance bonus to your AC or saving throw against the triggering effect. Regardless of whether you are affected by the triggering effect, you may attempt to redirect the effect at a target within 30 feet. If the effect requires a saving throw, the target must attempt the same saving throw. If it requires an attack roll, attempt a shield attack roll to determine whether it hits.</p>\n<p>Effect: Improved Mirror</p>"
+    },
+    {
+      "uniqueIdentiier": "fbf84fd0-f3b2-4675-a61c-3616f26d1826",
+      "name": "+2 Shield Potency Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 9,
+      "price": 935,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the durability of the shield. Increase the shield's Hit Point total by multiplying the base Hit Points of the shield by 5. The shield can be etched with two property runes.</p>\n<p>You can upgrade the shield potency rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "355f1be8-6c28-42f8-a008-b32ae29cf849",
+      "name": "Hardened Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 1065,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the Hardness of the shield. Increase the shield's Hardness by 4 if it's a light shield, by 7 if it's a medium shield, or by 8 if it's a heavy shield.</p>\n<p>You can upgrade the hardened rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference&nbsp; between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "eeb2b933-4bd2-4fa9-a139-008fb2bc7c63",
+      "name": "Hardened Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 18,
+      "price": 20065,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the Hardness of the shield. Increase the shield's Hardness by 8 if it's a light shield, by 11 if it's a medium shield, or by 13 if it's a heavy shield.</p>\n<p>You can upgrade the hardened rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference&nbsp; between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "7ced48e0-d066-4af4-9aac-17acbdbee05e",
+      "name": "Hardened Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 65,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the Hardness of the shield. Increase the shield's Hardness by 2 if it's a light shield, by 3 if it's a medium shield, or by 4 if it's a heavy shield.</p>\n<p>You can upgrade the hardened rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference&nbsp; between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "4c4315fa-a92e-4909-ac8e-23c296ea0ba2",
+      "name": "+3 Shield Potency Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 15,
+      "price": 8935,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the durability of the shield. Increase the shield's Hit Point total by multiplying the base Hit Points of the shield by 7. The shield can be etched with three property runes.</p>\n<p>You can upgrade the shield potency rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "ff5cf728-8ddd-4b7b-aae5-a7ec0ff1140c",
+      "name": "+1 Shield Potency Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 103,
+      "runeType": 2,
+      "itemLevel": 3,
+      "price": 35,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Magic wards increase the durability of the shield. Increase the shield's Hit Point total by multiplying the base Hit Points of the shield by 3. The shield can be etched with one property rune.</p>\n<p>You can upgrade the shield potency rune already etched on a shield to a stronger version, increasing the values of the existing rune to those of the new rune. You must have the formula of the stronger rune to do so, and the Price of the upgrade is the difference between the runes' Prices.</p>\n<p>&nbsp;</p>\n<p><strong>Foundry Instructions:&nbsp;</strong>You can apply the effects of this rune to a shield in a character's inventory by dragging and dropping this rune to the character's sheet. After dropping the item on the character's sheet, you will be prompted by a dialog to choose which shield you would like to apply it to.&nbsp; You may also choose to just place it into your inventory at that time.</p>"
+    },
+    {
+      "uniqueIdentiier": "dbc6f84d-64d8-41d1-84d0-98b6fefc3fbc",
+      "name": "Living Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 125,
+      "traits": "Common, Primal, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune of twisting roots causes the shield to morph and change into a thick mass of overlapping, living vines. The shield gains the plant trait and is considered to be made entirely of wood. It is considered a valid target for Shillelagh, and once per day you may cast&nbsp;<em>shillelagh</em> as a 1st-rank spell. This rune may be etched onto a shield made from precious materials. If it is, the shield retains the benefits of the precious material, but is still considered to be made of wood.</p>"
+    },
+    {
+      "uniqueIdentiier": "6d022bca-077f-4966-92f1-ce0fdc884805",
+      "name": "Taunting Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 2500,
+      "traits": "Common, Enchantment, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This chaotic rune encourages enemies to attack you instead of your allies.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> command, Interact (auditory, linquistic, mental); <strong>Targets</strong> an enemy within 15 feet; <strong>Effect</strong> You Raise a Shield and shout a taunt at your target, enhanced by the magic of the rune. The target must make a Will save against the higher of your spell DC or class DC. On a failure the creature ignores other creatures in the area and concentrates on defeating you for 1 round. The creature will still attack anyone preventing them from attacking you. On a failure or critical failure, the target can only take actions that could potentially damage you or creatures preventing the target from reaching you. The target will work with other creatures that confront you. On a critical failure the duration is 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "a1c8151c-40e1-483b-a276-bcb8953855d6",
+      "name": "Glyphed Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 14,
+      "price": 4700,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This intricate and complex rune creates a reservoir that can hold magical potential. Once per day as a 10-minute activity, a creature may imbue the shield with a hostile spell, which is consumed by this activity. The stored spell must take 3 actions or fewer to cast, have a hostile effect, and target one or more creatures or have an area. The spell cannot be higher than 4th-rank. The first time you use your Shield Block reaction, or any Shield Reaction that is triggered by an enemy's action, the glyph is set off, casting the stored spell from the shield's position.&nbsp;</p>\n<p>If the spell targets one or more creatures, it targets the creature who triggered the glyph. If the spell has an area that is a line or cone, the spell is cast from the shield with the triggering creature in the center of the area of effect. If the spell is an emanation, the emanation comes from the shield. If the spell's area is a burst, the burst is centered on the triggering creature.</p>\n<p>If the spell deals damage, the shield takes the spell's damage as if it had been hit or failed its save against the spell, reduced by the shield's Hardness as usual, even if the shield would not be in the spell's effect.</p>\n<p>The stored spell remains in the shield until it is triggered or until you make your next daily preparations.</p>"
+    },
+    {
+      "uniqueIdentiier": "5cbf7ef7-acfa-40fb-8f52-1949424d6d05",
+      "name": "Thirsting Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 14,
+      "price": 4600,
+      "traits": "Common, Invested, Magical, Necromancy, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune evokes vague impressions of dripping blood and fresh meat. When you hit a creature that has blood or a similar life essence with this shield or any attachment or adjustment on this shield and deal damage, the shield regains 10 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "8a6b42f3-6e5f-4a04-ab45-d15f48c5a6f1",
+      "name": "Energy-Resistant Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 150,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune symbolizing one of the primary elements protects this shield and its wearer from that element. You and the shield gain resistance 3 to acid, cold, electricity, fire, or sonic. The crafter chooses the type of damage when creating the rune. Multiple energy-resistant runes can be etched onto a shield; rather than using only the highest-level effect, each must provide resistance to a different damage type. For instance, a +2 fire-resistant cold-resistant shield would give you fire resistance 3 and cold resistance 3.</p>"
+    },
+    {
+      "uniqueIdentiier": "b73bb276-4b4d-4904-b00a-16afcb55c07f",
+      "name": "Moonlit Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 150,
+      "traits": "Common, Divination, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune is a simple shape of a waxing moon and allows you to see in dimly lit conditions. When you Raise a Shield, you can see in dim light as though you had Low-Light Vision until the end of your next turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "067f931f-c625-4648-8ba5-57a80c489c78",
+      "name": "Glyphed Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 17,
+      "price": 17000,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This intricate and complex rune creates a reservoir that can hold magical potential. Once per day as a 10-minute activity, a creature may imbue the shield with a hostile spell, which is consumed by this activity. The stored spell must take 3 actions or fewer to cast, have a hostile effect, and target one or more creatures or have an area. The spell cannot be higher than 5th-rank. The first time you use your Shield Block reaction, or any Shield Reaction that is triggered by an enemy's action, the glyph is set off, casting the stored spell from the shield's position.&nbsp;</p>\n<p>If the spell targets one or more creatures, it targets the creature who triggered the glyph. If the spell has an area that is a line or cone, the spell is cast from the shield with the triggering creature in the center of the area of effect. If the spell is an emanation, the emanation comes from the shield. If the spell's area is a burst, the burst is centered on the triggering creature.</p>\n<p>If the spell deals damage, the shield takes the spell's damage as if it had been hit or failed its save against the spell, reduced by the shield's Hardness as usual, even if the shield would not be in the spell's effect.</p>\n<p>The stored spell remains in the shield until it is triggered or until you make your next daily preparations.</p>"
+    },
+    {
+      "uniqueIdentiier": "a35f8543-4557-4810-b583-0f6fe18d45d1",
+      "name": "Undead Shield Rune, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 15,
+      "price": 8000,
+      "traits": "Common, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune in the shape of a skull transforms your shield into an intertwined mass of bones. It is considered to be made of bones regardless of its original material. Once per day you may cast the Boneshaker&nbsp;spell. You do not need a free hand for the manipulate components of this casting. This rune may be etched onto a shield made from precious materials. If it is, the shield retains the benefits of the precious material, but is still considered to be made of bone.</p>\n<p>The shield is considered an undead creature for the purpose of healing derived from void energy, and regains Hit Points as normal when it is affected by these abilities. When targeted by the Repair activity it regains half the normal amount of Hit Points.</p>\n<p>The shield becomes sentient and has a personality of its own. It can speak through an animated mouth on the shield, and you can also communicate with it telepathically. The shield's personality is generally helpful to you. Each <em>true undead rune</em> is either charismatic or knowledgeable, which affects its abilities and personality.</p>"
+    },
+    {
+      "uniqueIdentiier": "8b7a6e99-15ae-4f07-8c31-406ecd6a6d8f",
+      "name": "Focusing Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 515,
+      "traits": "Common, Divination, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This spiraling rune quickly fades as the shield itself becomes transparent like glass, allowing you to see through and enhancing your vision of distant objects. A shield etched with this rune functions as a fine spyglass.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> twice per day; <strong>Effect</strong> You gain a +1 status bonus to your next Recall Knowledge check about a target that is visible to you before the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "4aa90c2f-0ed8-4b0f-906e-4bc42247fd71",
+      "name": "Launching Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 130,
+      "traits": "Common, Evocation, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>Runes of levitation and force grant a powerful launching effect when timed correctly. Once per minute, when an adjacent ally Leaps, you may use your reaction to boost their jump with your shield. When you use your reaction this way, your ally can choose to attempt a High Jump or Long Jump instead of a Leap without using any additional actions, and does not need to Stride before the attempt. Additionally you increase the distance of their Leap by 20 feet.&nbsp; This increase is cumulative with any bonuses to Leap distance that your ally benefits from, and they may move further than their Speed during this Leap.</p>\n<p>Additionally, when you make a ranged attack with a thrown weapon while wielding a shield etched with this rune you may incorporate your shield into your throwing technique, boosting the speed of your attacks. Increase the range of the thrown weapon by 5 feet. If the shield etched with this rune has the thrown property, it also gains this range increase.</p>"
+    },
+    {
+      "uniqueIdentiier": "7b264149-a702-4df9-bb0f-0b55f5ea6c2b",
+      "name": "Living Shield Rune, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 15,
+      "price": 8000,
+      "traits": "Rare, Primal, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune of twisting roots causes the shield to morph and change into a thick mass of overlapping, living vines. The shield gains the plant trait and is considered to be made entirely of wood. It is considered a valid target for Shillelagh, and once per day you may cast&nbsp;<em>shillelagh</em>&nbsp;as a 1st-rank spell.</p>\n<p>The shield is considered a living creature for the purpose of healing derived from vitality, and regains Hit Points as normal when it is affected by these abilities. When targeted by the Repair activity it regains half the normal amount of Hit Points.</p>\n<p>The shield becomes sentient and has a personality of its own. It can speak through an animated mouth on the shield, and you can also communicate with it telepathically. The shield's personality is generally helpful to you. Each <em>true living rune</em> is either charismatic or knowledgeable, which affects its abilities and personality.</p>"
+    },
+    {
+      "uniqueIdentiier": "6304e008-89e1-4657-9e9f-1bc2402df15b",
+      "name": "Sliding Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 800,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune is capable of creating a sheen of force energy around the face of your shield that makes it lightly repulse other objects. This allows it to effortlessly slide across terrain, among other benefits. As a single action you may drop your shield and hop onto it, propelling yourself forward as you do so; you may Stride up to your Speed during this action, ignoring difficult terrain. If your shield was raised before taking this action, it is no longer raised. At the end of your movement, you may pick up your shield as a free Interact action. You may Stride twice with this action if you are on a descending slope.</p>\n<p>Once per minute, if you end this movement adjacent to an enemy this rune can emit a burst of force energy to destabilize them; the enemy takes a -2 circumstance penalty to their Reflex DC until the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "f7cc6670-4b70-422f-9258-07d848629220",
+      "name": "Spell-Saving Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 110,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune of steadying can activate periodically to stabilize the shield, protecting your hand from the disruptive effects of being struck while casting your spell.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> envision; <strong>Frequency</strong> once per hour; <strong>Effect</strong> The rune flares and activates, stabilizing your shield hand and protecting the delicate motions that must be performed to cast the spell. Resolve the critical hit as normal, but your spell is not disrupted.</p>"
+    },
+    {
+      "uniqueIdentiier": "cd0018e8-a06f-4dcc-9ea1-301ac23f12ba",
+      "name": "Reverberating Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 520,
+      "traits": "Common, Evocation, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune spreads across the shield's face like waves. Any time an attack misses you because of your shield's circumstance bonus to Armor Class or you use the Shield Block reaction, the shockwave of the impact with your shield is stored in this rune for 1 round.</p>\n<p>The next time you hit a target with this shield, you release this stored energy in a reverberating sonic blast, dealing additional sonic damage equal to the number of weapon damage dice. On a critical hit, you trigger a reverberation in the target's body, dealing 2d4 persistent sonic damage, and deafening the target for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "c6b564b3-c6b7-4d95-96c7-1e222ab13bb5",
+      "name": "Summoning Shield Rune, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 17,
+      "price": 16000,
+      "traits": "Common, Conjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>The rune carved on the face of this shield represents a type of summoned creature. The crafter chooses between any common summoning spell up to 8th-rank when crafting this rune.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">t</span> command; <strong>Frequency</strong> once per day; <strong>Effect</strong> You Raise the Shield and a creature leaps out of the face of it, launching into combat. This has the same effect as a 8th-rank version of the chosen summoning spell, except that the creature must be summoned in a square adjacent to you. You can spend an action on subsequent turns to sustain the creature and grant it actions as normal. This action has the concentrate trait. If you do not sustain the effect, it ends at the end of your turn and the creature disappears.</p>"
+    },
+    {
+      "uniqueIdentiier": "b3a9a335-08a3-4f59-8a75-0974f4ae8616",
+      "name": "Summoning Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 13,
+      "price": 3000,
+      "traits": "Common, Conjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>The rune carved on the face of this shield represents a type of summoned creature. The crafter chooses between any common summoning spell up to 6th-rank when crafting this rune.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">t</span> command; <strong>Frequency</strong> once per day; <strong>Effect</strong> You Raise the Shield and a creature leaps out of the face of it, launching into combat. This has the same effect as a 6th-rank version of the chosen summoning spell, except that the creature must be summoned in a square adjacent to you. You can spend an action on subsequent turns to sustain the creature and grant it actions as normal. This action has the concentrate trait. If you do not sustain the effect, it ends at the end of your turn and the creature disappears.</p>"
+    },
+    {
+      "uniqueIdentiier": "bc8f1b38-1777-4b0a-ad2b-f3f082afd74c",
+      "name": "Holding Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 11,
+      "price": 1100,
+      "traits": "Common, Conjuration, Extradimensional, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This sprawling rune creates an extradimensional space inside your shield. You may store items inside your shield, through an opening near the handle or straps. The extradimensional space can hold up to 24 bulk of items and does not affect the bulk of the shield. Objects must still be able to fit through the opening, which is large enough to insert items as large as the shield itself. For example, a <em>+1 holding targe</em> has an opening large enough for only light items to be inserted, while a <em>+1 holding scutum</em> has an opening large enough to fit items up to 4 bulk. You can retrieve an item stored in this extradimensional space with a single Interact action.</p>"
+    },
+    {
+      "uniqueIdentiier": "da654841-fc07-45d4-8ce0-677e0faecf59",
+      "name": "Returning Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": "2",
+      "price": 30,
+      "traits": "Common, Conjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield that doesn't have the cumbersome trait</p>\n<hr />\n<p>This light blue rune of swirling lines allows your shield to instantly return to your hand. Any time your shield leaves your square as part of a Shield Reaction or when thrown for any other reason, it returns to your hand as soon as that action is completed.</p>"
+    },
+    {
+      "uniqueIdentiier": "b60c24d0-1b1d-45e6-bcf0-064d52f79866",
+      "name": "Seeing Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 310,
+      "traits": "Common, Divination, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune that roughly resembles an eye grants the inscribed shield the ability to see through deceit and illusions. You gain a +1 item bonus to Perception checks to Sense Motive and any check made to disbelieve an illusion.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> envision; <strong>Frequency</strong> once per day; <strong>Effect</strong> The rune eye on your shield flares open and attempts to shatter illusions in front of it. You Raise a Shield and briefly close your eyes, seeing through the shield's rune. Attempt a counteract check against each illusion within a 30-foot cone. If you have a spellcasting class feature, you may use your counteract bonus as if you were counteracting the illusion yourself, otherwise your counteract bonus is +13. In either case this is a 4th-rank counteract effect.</p>"
+    },
+    {
+      "uniqueIdentiier": "49656fb8-b863-4c00-ba98-3b14275d8f25",
+      "name": "Heavy Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 100,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> etched onto a medium or heavy shield</p>\n<hr />\n<p>This thick rune makes your shield more difficult for enemies to interact with. You gain a +2 item bonus to your Fortitude DC against attempts to Grapple or Shove you.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> envision; <strong>Frequency</strong> once per day; <strong>Trigger</strong> A creature would cause you to automatically be grabbed or shoved. <strong>Effect</strong> Make a Shove or Grapple attempt against the triggering creature, matching the type of action that triggered this reaction; on a success the triggering action is interrupted. On a critical success, you may Shove or Grapple the triggering creature.</p>"
+    },
+    {
+      "uniqueIdentiier": "8112f6f5-c86e-4e9e-bc7a-c21f81e2eeca",
+      "name": "Resuscitating Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 16,
+      "price": 12000,
+      "traits": "Common, Invested, Magical, Necromancy, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This gentle white rune provides aid and succor when you need it most. Once per day the first time your turn starts and you have the dying condition, you regain 1 Hit Point.</p>"
+    },
+    {
+      "uniqueIdentiier": "69065d73-8c83-4d24-a0f4-6e9efda82ed0",
+      "name": "Taunting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 240,
+      "traits": "Common, Enchantment, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This chaotic rune encourages enemies to attack you instead of your allies.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> command, Interact (auditory, linquistic, mental); <strong>Targets</strong> an enemy within 15 feet; <strong>Effect</strong> You Raise a Shield and shout a taunt at your target, enhanced by the magic of the rune. The target must make a Will save against the higher of your spell DC or class DC. On a failure the creature ignores other creatures in the area and concentrates on defeating you for 1 round. The creature will still attack anyone preventing them from attacking you, uses tactics deemed most convenient to defeat you, and works with other creatures that confront you. On a critical failure the duration is 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "0f5e7a41-d5b0-4a38-9c6f-fc670c50bb18",
+      "name": "Focusing Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 130,
+      "traits": "Common, Divination, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This spiraling rune quickly fades as the shield itself becomes transparent like glass, allowing you to see through and enhancing your vision of distant objects. A shield etched with this rune functions as a fine spyglass.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> once per day; <strong>Effect</strong> You gain a +1 status bonus to your next Recall Knowledge check about a target that is visible to you before the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "f46dbb19-6103-4d4d-bbeb-c5444170524a",
+      "name": "Gusting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 65,
+      "traits": "Common, Evocation, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This light rune seems to dance around the face of the shield after it is inscribed.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> command; <strong>Frequency</strong> once per day; <strong>Effect</strong> The shield casts the Gust of Wind&nbsp;spell in a direction of your choosing. The DC for this effect is the better of your class DC or spell DC.</p>"
+    },
+    {
+      "uniqueIdentiier": "4daa44f1-5999-4e4c-8166-760cc20cc4eb",
+      "name": "Summoning Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 180,
+      "traits": "Common, Conjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>The rune carved on the face of this shield represents a type of summoned creature. The crafter chooses between any common 1st- or 2nd-rank summoning spell when crafting this rune.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">t</span> command; <strong>Frequency</strong> once per day; <strong>Effect</strong> You&nbsp; and a creature leaps out of the face of it, launching into combat. This has the same effect as a 2nd-rank version of the chosen summoning spell, except that the creature must be summoned in a square adjacent to you. You can spend an action on subsequent turns to sustain the creature and grant it actions as normal. This action has the concentrate trait. If you do not sustain the effect, it ends at the end of your turn and the creature disappears.</p>"
+    },
+    {
+      "uniqueIdentiier": "dcaa04e9-49d6-4e9c-b634-80c50ab5577a",
+      "name": "Weapon-Storing Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 550,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune allows the shield to be combined with a weapon. During your daily preparations, you may combine any one-handed weapon (including a magical staff) with your shield. The weapon is consumed into the shield, which gains an image representing the weapon stored inside of it. The shield and weapon can be separated if desired at your next daily preparations.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">a</span> Interact; <strong>Effect</strong> You change the shield from its shield form into the stored weapon, or change it from the stored weapon back into a shield.</p>"
+    },
+    {
+      "uniqueIdentiier": "424b1201-bd27-4d7c-b50e-bceafb715275",
+      "name": "Environmental Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 200,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This circular rune imbues your shield with the power to surround you with breathable air.</p>\n<p>In addition, when activating this rune the wielder also gains the effects of 3rd-rank <em>environmental endurance</em>. Both effects last for 24 hours. These effects can now also be triggered when the wielder enters an area of severe cold or heat.</p>\n<hr>\n<p><strong>Activate</strong> <span class=\"pf2-icon\">r</span> envision; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You enter an area where you cannot breathe or an area of severe cold or heat; <strong>Effect</strong> A protective bubble emerges from your shield, granting you the benefits of  <em>air bubble</em> and 3rd-rank <em>environmental endurance</em>. Both effects last for 24 hours.</p>"
+    },
+    {
+      "uniqueIdentiier": "b3245efe-ad66-47e8-b1c7-f0d59c84c6c8",
+      "name": "Glyphed Shield Rune, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 20,
+      "price": 30000,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This intricate and complex rune creates a reservoir that can hold magical potential. Once per day as a 10-minute activity, a creature may imbue the shield with a hostile spell, which is consumed by this activity. The stored spell must take 3 actions or fewer to cast, have a hostile effect, and target one or more creatures or have an area. The spell cannot be higher than 6th-rank. The first time you use your Shield Block reaction, or any Shield Reaction that is triggered by an enemy's action, the glyph is set off, casting the stored spell from the shield's position.&nbsp;</p>\n<p>If the spell targets one or more creatures, it targets the creature who triggered the glyph. If the spell has an area that is a line or cone, the spell is cast from the shield with the triggering creature in the center of the area of effect. If the spell is an emanation, the emanation comes from the shield. If the spell's area is a burst, the burst is centered on the triggering creature.</p>\n<p>If the spell deals damage, the shield takes the spell's damage as if it had been hit or failed its save against the spell, reduced by the shield's Hardness as usual, even if the shield would not be in the spell's effect.</p>\n<p>The stored spell remains in the shield until it is triggered or until you make your next daily preparations.</p>"
+    },
+    {
+      "uniqueIdentiier": "f30c51a9-400b-4f5b-93fc-bae2669102a3",
+      "name": "Projecting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 9,
+      "price": 750,
+      "traits": "Common, Evocation, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune allows you to project a pure-force copy of your shield at a distance to protect someone else.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">a</span> envision; <strong>Requirements</strong> you have your shield raised; <strong>Targets</strong> an ally within 20 feet; <strong>Effect</strong> A copy of your shield made of force appears next to the target and grants them the same bonuses that you would normally receive when you Raise the Shield. Because you are puppeteering the shield clone instead of focusing on your own defense, your shield does not provide its normal bonuses to you. You may use any Shield Reaction as long as the trigger is satisfied based on the targeted ally's position.</p>"
+    },
+    {
+      "uniqueIdentiier": "0e2c234e-e570-4b50-8af9-998480b51129",
+      "name": "Reflecting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 320,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune of counteraction is inscribed on this shield, allowing the shield to absorb attacks and redirect them back at their source.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> command; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You are hit by a ranged weapon attack; <strong>Effect</strong> Change the target of the triggering attack from yourself to the attacker; use the same attack roll to determine the result of the attack. Your shield loses 10 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "ab70d0ff-c3e8-4d96-b46d-c47d776a5b15",
+      "name": "Reflecting Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 2500,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune of counteraction is inscribed on this shield, allowing the shield to absorb attacks and redirect them back at their source.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> command; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You are hit by a weapon attack; <strong>Effect</strong> Change the target of the triggering attack from yourself to the attacker; use the same attack roll to determine the result of the attack. Your shield loses 10 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "2ccf7a4f-6a12-48bd-ac5f-dac1518eb226",
+      "name": "Thirsting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 185,
+      "traits": "Common, Invested, Magical, Necromancy, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune evokes vague impressions of dripping blood and fresh meat. When you hit a creature that has blood or a similar life essence with this shield or any attachment or adjustment on this shield and deal damage, the shield regains 2 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "28651e78-50ea-40d9-a850-a16174e1b325",
+      "name": "Floating Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 2000,
+      "traits": "Uncommon, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune gives your shield a mind of its own.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"pf2-icon\">a</span>&nbsp;interact; <strong>Frequency</strong> once per day; <strong>Effect</strong> The shield releases itself from your arm and floats next to you. You gain your shield's circumstance bonus to AC as if you had raised it, but cannot use any Shield Reactions while it is floating in this way. After 1 minute, the magic dissipates and the shield drops to the ground. You can Interact to grab the shield and Dismiss this effect at any time.</p>\n<p>Effect: Floating Shield Rune</p>"
+    },
+    {
+      "uniqueIdentiier": "26eee186-94fd-479a-89d2-ea709d147c1b",
+      "name": "Living Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 1100,
+      "traits": "Common, Primal, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune of twisting roots causes the shield to morph and change into a thick mass of overlapping, living vines. The shield gains the plant trait and is considered to be made entirely of wood. It is considered a valid target for Shillelagh, and once per day you may cast&nbsp;<em>shillelagh</em> as a 1st-rank spell. This rune may be etched onto a shield made from precious materials. If it is, the shield retains the benefits of the precious material, but is still considered to be made of wood.</p>\n<p>The shield is considered a living creature for the purpose of healing derived from vitality, and regains Hit Points as normal when it is affected by these abilities. When targeted by the Repair activity it regains half the normal amount of Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "17d1539d-7cd4-4815-a695-33fa23ba14b7",
+      "name": "Feather Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 55,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> etched onto a light or medium shield</p>\n<hr />\n<p>Magical runes reduce the difficulty of wielding this shield. The shield gains the finesse trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "a8831fe1-6b43-4dd6-9b0f-44a2531b1280",
+      "name": "Holding Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 150,
+      "traits": "Common, Conjuration, Extradimensional, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This sprawling rune creates an extradimensional space inside your shield. You may store items inside your shield, through an opening near the handle or straps. The extradimensional space can hold up to 12 bulk of items and does not affect the bulk of the shield. Objects must still be able to fit through the opening, which is large enough to insert items as large as the shield itself. For example, a <em>+1 holding targe</em> has an opening large enough for only light items to be inserted, while a <em>+1 holding scutum</em> has an opening large enough to fit items up to 4 bulk. You can retrieve an item stored in this extradimensional space with a single Interact action.</p>"
+    },
+    {
+      "uniqueIdentiier": "790f0e0c-1469-4ee3-9558-a1d69e5c051e",
+      "name": "Glyphed Shield Rune, Lesser",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 500,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This intricate and complex rune creates a reservoir that can hold magical potential. Once per day as a 10-minute activity, a creature may imbue the shield with a hostile spell, which is consumed by this activity. The stored spell must take 3 actions or fewer to cast, have a hostile effect, and target one or more creatures or have an area. The spell cannot be higher than 2nd-rank. The first time you use your Shield Block reaction, or any Shield Reaction that is triggered by an enemy's action, the glyph is set off, casting the stored spell from the shield's position.&nbsp;</p>\n<p>If the spell targets one or more creatures, it targets the creature who triggered the glyph. If the spell has an area that is a line or cone, the spell is cast from the shield with the triggering creature in the center of the area of effect. If the spell is an emanation, the emanation comes from the shield. If the spell's area is a burst, the burst is centered on the triggering creature.</p>\n<p>If the spell deals damage, the shield takes the spell's damage as if it had been hit or failed its save against the spell, reduced by the shield's Hardness as usual, even if the shield would not be in the spell's effect.</p>\n<p>The stored spell remains in the shield until it is triggered or until you make your next daily preparations.</p>"
+    },
+    {
+      "uniqueIdentiier": "2baa9113-ebf8-492b-a87d-58721fe153f4",
+      "name": "Seeing Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 13,
+      "price": 4000,
+      "traits": "Common, Divination, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune that roughly resembles an eye grants the inscribed shield the ability to see through deceit and illusions. You gain a +2 item bonus to Perception checks to Sense Motive and any check made to disbelieve an illusion.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> envision; <strong>Frequency</strong> once per day; <strong>Effect</strong> The rune eye on your shield flares open and attempts to shatter illusions in front of it. You Raise a Shield and briefly close your eyes, seeing through the shield's rune. Attempt a counteract check against each illusion within a 30-foot cone. If you have a spellcasting class feature, you may use your counteract bonus as if you were counteracting the illusion yourself, otherwise your counteract bonus is +22. In either case this is a 7th-rank counteract effect.</p>"
+    },
+    {
+      "uniqueIdentiier": "02f24185-53f8-4480-84f5-22b84d503ad7",
+      "name": "Sliding Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 90,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune is capable of creating a sheen of force energy around the face of your shield that makes it lightly repulse other objects. This allows it to effortlessly slide across terrain, among other benefits. As a single action you may drop your shield and hop onto it, propelling yourself forward as you do so; you may Stride in a straight line up to your Speed during this action, ignoring difficult terrain. If your shield was raised before taking this action, it is no longer raised. At the end of your movement, you may pick up your shield as a free Interact action. You may Stride twice with this action if you are on a descending slope.</p>\n<p>Once per minute, if you end this movement adjacent to an enemy this rune can emit a burst of force energy to destabilize them; the enemy takes a -2 circumstance penalty to their Reflex DC until the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "548691b4-a438-4b3a-ab5d-f9a687983a8c",
+      "name": "Glamorous Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 75,
+      "traits": "Common, Illusion, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This multicolored rune causes the shield to glitter in the light. While the shield is raised it grants you a +1 item bonus to Deception checks to Feint.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You attempt a Feint check; <strong>Effect</strong> As you Feint, the shield sparkles even more, blasting scintillating light into the target's eyes. If your Feint is successful the target is also Dazzled for 1 round.</p>"
+    },
+    {
+      "uniqueIdentiier": "6f5c0523-371a-44ae-b430-6dbe31a32fae",
+      "name": "Darkness Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 300,
+      "traits": "Common, Illusion, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> etched onto a light shield</p>\n<hr>\n<p>This charcoal colored rune grants you a +1 item bonus to Stealth checks as long as&nbsp; you are wielding the shield that it is etched onto.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">t</span> envision; <strong>Frequency</strong> once per day; <strong>Effect</strong> The shield casts the Darkness spell, but it must be centered on your square. You may Raise a Shield as part of this activation.</p>"
+    },
+    {
+      "uniqueIdentiier": "4405d0e4-dc8e-406f-baeb-92c3c705a519",
+      "name": "Jinxed Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 9,
+      "price": 720,
+      "traits": "Curse, Common, Enchantment, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This carefully drawn hex rune has the power to bring misfortune on enemies who try to attack you.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> command; <strong>Frequency</strong> once per day; <strong>Trigger</strong> An enemy targets you with an attack; <strong>Effect</strong> You shout a quick hex word to trigger the curse on your shield. The enemy must roll their attack roll twice and keep the worse result. This is a misfortune effect. If you are a witch or have the witch archetype, you may reuse this ability as a focus spell by spending a focus point after you have consumed its daily use.</p>"
+    },
+    {
+      "uniqueIdentiier": "b8ad475a-a865-43b3-9aee-a1c82f03b8ed",
+      "name": "Throwing Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 225,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage</strong> etched onto a shield that doesn't have the cumbersome trait</p>\n<hr />\n<p>Most shields are not balanced to be thrown as weapons, but this rune evens out the weight distribution to allow just that. The shield gains the thrown trait with a range increment of 25 feet if it is light, 20 feet if it is medium, and 15 feet if it is heavy. It also gains the effects of a Returning Shield Rune.</p>"
+    },
+    {
+      "uniqueIdentiier": "48a19a4f-e218-44ce-aa23-1a6799c1f74b",
+      "name": "Protecting Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 70,
+      "traits": "Common, Abjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune of protection allows the shield to temporarily emit a magical field around itself to protect you or nearby allies. Once per minute the first time you or an adjacent ally takes physical damage your shield emits a protective field to reduce the force of the triggering attack. Reduce the amount of damage you or your ally takes by your shield's Hardness. If you also use your Shield Block reaction against the attack, this applies before your Shield Block.</p>"
+    },
+    {
+      "uniqueIdentiier": "fd43e5dc-abc7-4294-bb9c-6627ed7281fe",
+      "name": "Seeing Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 18,
+      "price": 19000,
+      "traits": "Common, Divination, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune that roughly resembles an eye grants the inscribed shield the ability to see through deceit and illusions. You gain a +3 item bonus to Perception checks to Sense Motive and any check made to disbelieve an illusion.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span> envision; <strong>Frequency</strong> once per day; <strong>Effect</strong> The rune eye on your shield flares open and attempts to shatter illusions in front of it. You Raise a Shield and briefly close your eyes, seeing through the shield's rune. Attempt a counteract check against each illusion within a 30-foot cone. If you have a spellcasting class feature, you may use your counteract bonus as if you were counteracting the illusion yourself, otherwise your counteract bonus is +30. In either case this is a 9th-rank counteract effect.</p>"
+    },
+    {
+      "uniqueIdentiier": "f99fa827-a475-4dd1-b3cc-2c0fc7c57058",
+      "name": "Focusing Shield Rune, True",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 16,
+      "price": 12500,
+      "traits": "Common, Divination, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This spiraling rune quickly fades as the shield itself becomes transparent like glass, allowing you to see through and enhancing your vision of distant objects. A shield etched with this rune functions as a fine spyglass.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> 4 times per day; <strong>Effect</strong> You gain a +3 status bonus to your next Recall Knowledge check about a target that is visible to you before the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "217869f5-cbcf-40a5-b70a-f687986febce",
+      "name": "Reflecting Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 17,
+      "price": 15000,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune of counteraction is inscribed on this shield, allowing the shield to absorb attacks and redirect them back at their source.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> command; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You are hit by any attack (including spell attacks); <strong>Effect</strong> Change the target of the triggering attack from yourself to the attacker; use the same attack roll to determine the result of the attack. Your shield loses 10 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "d712ffb9-25e7-4782-9d7e-900f3aad256a",
+      "name": "Furious Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 55,
+      "traits": "Common, Enchantment, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This red rune spreads out in jagged lines, connecting the shield with the emotions of its user. All Shield Reactions you can use with this shield gain the rage trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "c4b07890-df43-4d73-83f7-d19db03f57d6",
+      "name": "Retrieving Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 8,
+      "price": 500,
+      "traits": "Common, Conjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a buckler, targe, or shield gauntlet</p>\n<hr>\n<p>This rune of conjuration allows you to teleport a small item that you're wearing directly into your shield hand.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> once per minute; <strong>Effect</strong> You teleport a single item of light bulk that you're wearing directly into the hand wielding this shield. If this shield is also etched with a Holding Shield Rune, you may teleport items from within the extradimensional space, in addition to those you're wearing.</p>\n<p>As a free action within 1 minute of activating this rune, you may return the item you targeted with this activation to where it was before retrieving it.</p>"
+    },
+    {
+      "uniqueIdentiier": "1c17c1ae-db8d-4627-8ed5-31f7ab4710a1",
+      "name": "Environmental Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 2,
+      "price": 25,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This circular rune imbues your shield with the power to surround you with breathable air.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> envision; <strong>Frequency</strong> once per day; <strong>Trigger</strong> You enter an area&nbsp; where you cannot breathe; <strong>Effect</strong> a protective bubble emerges from your shield, granting you the benefits of Air Bubble</p>"
+    },
+    {
+      "uniqueIdentiier": "2280e1e1-e818-4e4b-8166-c374b9e8e5a9",
+      "name": "Undead Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 4,
+      "price": 125,
+      "traits": "Common, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune in the shape of a skull transforms your shield into an intertwined mass of bones. It is considered to be made of bones regardless of its original material. Once per day you may cast the Boneshaker&nbsp;spell. You do not need a free hand for the manipulate components of this casting. This rune may be etched onto a shield made from precious materials. If it is, the shield retains the benefits of the precious material, but is still considered to be made of bone.</p>"
+    },
+    {
+      "uniqueIdentiier": "8a0ed190-9cdb-49a7-8df1-37e00931a107",
+      "name": "Thirsting Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 9,
+      "price": 750,
+      "traits": "Common, Invested, Magical, Necromancy, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune evokes vague impressions of dripping blood and fresh meat. When you hit a creature that has blood or a similar life essence with this shield or any attachment or adjustment on this shield and deal damage, the shield regains 5 Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "47236159-89af-4abc-95b6-2d5319958091",
+      "name": "Aggressive Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 6,
+      "price": 215,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune enables the shield to attack almost entirely on its own when raised.</p>\n<hr />\n<p><strong>Activate&nbsp;<span class=\"pf2-icon\">a</span></strong> Interact; <strong>Frequency</strong> once per day; <strong>Effect</strong> Once activated the shield launches itself at enemies when you raise it. The shield becomes animated for 1 minute, during which time you can Strike with it as a free action each time you Raise the Shield. If this shield has a weapon attachment, use those statistics for Strikes made with the shield, otherwise Strikes made while this effect is active deal 2d4 bludgeoning damage on a hit.</p>"
+    },
+    {
+      "uniqueIdentiier": "91e0efe4-5a86-4f93-a45e-2b10db96ffce",
+      "name": "Focusing Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 2500,
+      "traits": "Common, Divination, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This spiraling rune quickly fades as the shield itself becomes transparent like glass, allowing you to see through and enhancing your vision of distant objects. A shield etched with this rune functions as a fine spyglass.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> 3 times per day; <strong>Effect</strong> You gain a +2 status bonus to your next Recall Knowledge check about a target that is visible to you before the end of your turn.</p>"
+    },
+    {
+      "uniqueIdentiier": "ed5f73c7-c205-45af-863f-f87b8cb7ba57",
+      "name": "Undead Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 1100,
+      "traits": "Common, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a shield</p>\n<hr>\n<p>This rune in the shape of a skull transforms your shield into an intertwined mass of bones. It is considered to be made of bones regardless of its original material. Once per day you may cast the Boneshaker&nbsp;spell. You do not need a free hand for the manipulate components of this casting. This rune may be etched onto a shield made from precious materials. If it is, the shield retains the benefits of the precious material, but is still considered to be made of bone.</p>\n<p>The shield is considered an undead creature for the purpose of healing derived from void energy, and regains Hit Points as normal when it is affected by these abilities. When targeted by the Repair activity it regains half the normal amount of Hit Points.</p>"
+    },
+    {
+      "uniqueIdentiier": "a3a87a6a-23f6-40aa-a4ef-baa2dd1ae5e0",
+      "name": "Energy-Resistant Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 950,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune symbolizing one of the primary elements protects this shield and its wearer from that element. You and the shield gain resistance 6 to acid, cold, electricity, fire, or sonic. The crafter chooses the type of damage when creating the rune. Multiple energy-resistant runes can be etched onto a shield; rather than using only the highest-level effect, each must provide resistance to a different damage type. For instance, a +2 greater fire-resistant greater cold-resistant shield would give you fire resistance 6 and cold resistance 6.</p>"
+    },
+    {
+      "uniqueIdentiier": "df92d0e0-6e3b-49b5-b520-0e02f9249435",
+      "name": "Hungering Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 350,
+      "traits": "Common, Invested, Magical, Necromancy, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This vicious rune seems to hunger for slaughter, becoming stronger when you kill creatures. When you reduce a creature to 0 Hit Points with an attack from this shield or an attachment or adjustment on this shield, the shield gains a status bonus to Hardness equal to the creature's level and a +1 status bonus to attack rolls for 1 minute. Both effects end early after using any Shield Reaction that would reduce damage you would take by the shield's Hardness, such as Shield Block.</p>"
+    },
+    {
+      "uniqueIdentiier": "6752d0f3-d34b-4509-9511-eccdfc51266d",
+      "name": "Spellguarding Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 380,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>Eldritch runes etched onto the shield protect it and its wielder from magical energies. While you have have the shield raised, you also gain its circumstance bonus to saving throws against spells that target you.</p>"
+    },
+    {
+      "uniqueIdentiier": "189b370a-5b63-4dcf-bd0f-776157bf5be3",
+      "name": "Summoning Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 9,
+      "price": 800,
+      "traits": "Common, Conjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>The rune carved on the face of this shield represents a type of summoned creature. The crafter chooses between any common summoning spell up to 4th-rank when crafting this rune.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">t</span> command; <strong>Frequency</strong> once per day; <strong>Effect</strong> You Raise the Shield and a creature leaps out of the face of it, launching into combat. This has the same effect as a 4th-rank version of the chosen summoning spell, except that the creature must be summoned in a square adjacent to you. You can spend an action on subsequent turns to sustain the creature and grant it actions as normal. This action has the concentrate trait. If you do not sustain the effect, it ends at the end of your turn and the creature disappears.</p>"
+    },
+    {
+      "uniqueIdentiier": "569f185f-de73-4f13-9fa4-d228b92e8830",
+      "name": "Confounding Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 10,
+      "price": 1000,
+      "traits": "Common, Enchantment, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This swirling rune causes the face of the shield to shift in mesmerizing ways, confusing enemies between friend and foe.</p>\n<hr />\n<p><strong>Activate</strong> <span class=\"pf2-icon\">f</span>&nbsp;command; <strong>Frequency</strong> once per day; <strong>Trigger</strong> An enemy misses you while you have your shield raised; <strong>Effect </strong>The enemy is subjected to the effect of the Confusion&nbsp;spell (DC 29).</p>"
+    },
+    {
+      "uniqueIdentiier": "08c6caed-5139-4de3-ae13-3bbac07dbb84",
+      "name": "Reverberating Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 16,
+      "price": 12700,
+      "traits": "Common, Evocation, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune spreads across the shield's face like waves. Any time an attack misses you because of your shield's circumstance bonus to Armor Class or you use the Shield Block reaction, the shockwave of the impact with your shield is stored in this rune for 1 round.</p>\n<p>The next time you hit a target with this shield, you release this stored energy in a reverberating sonic blast, dealing additional sonic damage equal to three times the number of weapon damage dice. On a critical hit, you trigger a reverberation in the target's body, dealing 6d4 persistent sonic damage, and deafening the target for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "14634d2a-57d3-4e8a-bbdd-c8d921abc13d",
+      "name": "Reverberating Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 12,
+      "price": 2250,
+      "traits": "Common, Evocation, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune spreads across the shield's face like waves. Any time an attack misses you because of your shield's circumstance bonus to Armor Class or you use the Shield Block reaction, the shockwave of the impact with your shield is stored in this rune for 1 round.</p>\n<p>The next time you hit a target with this shield, you release this stored energy in a reverberating sonic blast, dealing additional sonic damage equal to two times the number of weapon damage dice. On a critical hit, you trigger a reverberation in the target's body, dealing 4d4 persistent sonic damage, and deafening the target for 1 minute.</p>"
+    },
+    {
+      "uniqueIdentiier": "d5deb327-3c76-4833-beb8-ff77b150eb65",
+      "name": "Enlarging Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 7,
+      "price": 325,
+      "traits": "Common, Invested, Magical, Transmutation, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This rune pattern etched around the edge of your shield gives it the ability to grow on command.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">d</span>&nbsp;command; <strong>Frequency</strong> once per minute <strong>Effect</strong> The shield gains the cumbersome trait and provides cover to other creatures until the end of your next turn. You Raise a Shield and command it to become larger. You may choose to spend an action to Take Cover while this effect is active to increase the circumstance bonus to AC from raising your shield by +2. On subsequent turns you may sustain this effect by spending an action to Raise the Shield again. You can Dismiss this effect as a free action with the concentrate trait.</p>"
+    },
+    {
+      "uniqueIdentiier": "3fe0774c-06ac-4d98-a59b-124511f3b474",
+      "name": "Knowing Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 5,
+      "price": 160,
+      "traits": "Common, Divination, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This complicated rune gives the power to gain knowledge about enemies who attack you or your allies. You gain a +1 item bonus to Recall Knowledge checks while wielding this shield.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> once per hour; <strong>Trigger</strong> You use a Shield Reaction in response to an enemy's action. <strong>Effect</strong> You Recall Knowledge about the triggering enemy.</p>"
+    },
+    {
+      "uniqueIdentiier": "c5aebafc-b4c0-41df-a35c-27a633916769",
+      "name": "Glyphed Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 11,
+      "price": 1200,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This intricate and complex rune creates a reservoir that can hold magical potential. Once per day as a 10-minute activity, a creature may imbue the shield with a hostile spell, which is consumed by this activity. The stored spell must take 3 actions or fewer to cast, have a hostile effect, and target one or more creatures or have an area. The spell cannot be higher than 3rd-rank. The first time you use your Shield Block reaction, or any Shield Reaction that is triggered by an enemy's action, the glyph is set off, casting the stored spell from the shield's position.&nbsp;</p>\n<p>If the spell targets one or more creatures, it targets the creature who triggered the glyph. If the spell has an area that is a line or cone, the spell is cast from the shield with the triggering creature in the center of the area of effect. If the spell is an emanation, the emanation comes from the shield. If the spell's area is a burst, the burst is centered on the triggering creature.</p>\n<p>If the spell deals damage, the shield takes the spell's damage as if it had been hit or failed its save against the spell, reduced by the shield's Hardness as usual, even if the shield would not be in the spell's effect.</p>\n<p>The stored spell remains in the shield until it is triggered or until you make your next daily preparations.</p>"
+    },
+    {
+      "uniqueIdentiier": "7e80de7b-ce44-4087-a6a2-c1ea313c8125",
+      "name": "Energy-Resistant Shield Rune, Major",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 15,
+      "price": 7000,
+      "traits": "Common, Abjuration, Invested, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>A rune symbolizing one of the primary elements protects this shield and its wearer from that element. You and the shield gain resistance 10 to acid, cold, electricity, fire, or sonic. The crafter chooses the type of damage when creating the rune. Multiple energy-resistant runes can be etched onto a shield; rather than using only the highest-level effect, each must provide resistance to a different damage type. For instance, a +2 major fire-resistant major cold-resistant shield would give you fire resistance 10 and cold resistance 10.</p>"
+    },
+    {
+      "uniqueIdentiier": "7c18cbca-c95a-48cd-8fe7-dedcbde0b04f",
+      "name": "Jinxed Shield Rune, Greater",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 14,
+      "price": 4500,
+      "traits": "Curse, Common, Enchantment, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p>This carefully drawn hex rune has the power to bring misfortune on enemies who try to attack you.</p>\n<hr />\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">r</span> command; <strong>Frequency</strong> once per minute; <strong>Trigger</strong> An enemy hits you with an attack; <strong>Effect</strong> You shout a quick hex word to trigger the curse on your shield. The enemy must roll their attack roll twice and keep the worse result. This is a misfortune effect. If you are a witch or have the witch archetype, you may reuse this ability as a focus spell by spending a focus point after you have consumed its once-per-minute use.</p>"
+    },
+    {
+      "uniqueIdentiier": "bc0bd37a-40cd-4693-b543-414d4f1ad5cd",
+      "name": "Retrieving Shield Rune",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "category": 8,
+      "itemLevel": 3,
+      "price": 60,
+      "traits": "Common, Conjuration, Magical, 3rd Party",
+      "usage": "applied to shield",
+      "description": "<p><strong>Usage&nbsp;</strong>etched onto a buckler, targe, or shield gauntlet</p>\n<hr>\n<p>This rune of conjuration allows you to teleport a small item that you're wearing directly into your shield hand.</p>\n<hr>\n<p><strong>Activate</strong>&nbsp;<span class=\"pf2-icon\">f</span> envision; <strong>Frequency</strong> once per minute; <strong>Effect</strong> You teleport a single item of light bulk that you're wearing directly into the hand wielding this shield. If this shield is also etched with a Holding Shield Rune, you may teleport items from within the extradimensional space, in addition to those you're wearing.</p>"
+    }
+  ],
+  "listCustomShields": [
+    {
+      "uniqueIdentiier": "DAqvWzUxY6AtS6wm",
+      "name": "Viking Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 1,
+      "category": 8,
+      "traits": "Accessible, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 15,
+      "hardness": 5,
+      "description": "<p>A round shield usually made of layered wood. Generally between 2-3 feet in diameter, the viking shield is light and extremely mobile for the protection that it affords, but sacrifices some durability for those qualities.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">5</td>\n<td class=\"everything-shields_hit-points\">15</td>\n<td class=\"everything-shields_broken-threshold\">7</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "DQEpFMgL3gBFG44u",
+      "name": "Fist Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 2,
+      "category": 8,
+      "traits": "3rd Party",
+      "usage": "held in one hand",
+      "ac": 1,
+      "hp": 10,
+      "hardness": 4,
+      "description": "<p>This rectangular metal shield is usually about 1 foot square and primarily used by duelists. It offers slightly more protection than the buckler at the expense of requiring the use of a hand to wield it the entire time.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">4</td>\n<td class=\"everything-shields_hit-points\">10</td>\n<td class=\"everything-shields_broken-threshold\">5</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "GNiaKbO5K3Ack0Jk",
+      "name": "Heater Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 4,
+      "category": 8,
+      "traits": "Riding Shield, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 18,
+      "hardness": 5,
+      "description": "<p>This wooden or metal shield is crafted in an elongated heart shape that makes it one of the most versatile shields available. It is small enough to be used effectively from horseback, and often emblazoned with a coat of arms or heraldry on its face.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">5</td>\n<td class=\"everything-shields_hit-points\">18</td>\n<td class=\"everything-shields_broken-threshold\">9</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "GTJ4M2iDtpL4vGUL",
+      "name": "Scutum",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 12,
+      "category": 8,
+      "traits": "Cumbersome, Deflecting, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 26,
+      "hardness": 6,
+      "description": "<p>An ancient style of shield, but still effective, the scutum is large and rectangular, with a convex shape to help deflect incoming blows rather than absorb them into the shield. It is primarily made of wood and typically reinforced with metal bands. Famously used in shield formations, this shield is no less effective when used alone.</p>\n<p>AC increases to +4 if you are using the Take Cover action.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">6</td>\n<td class=\"everything-shields_hit-points\">26</td>\n<td class=\"everything-shields_broken-threshold\">13</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "Gxogm1jHxkZUYdgA",
+      "name": "Pavise",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 15,
+      "category": 8,
+      "traits": "Cumbersome, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 28,
+      "hardness": 7,
+      "description": "<p>This enormous rectangular metal shield can be used to protect the wielder's entire body, and is often used as a source of cover for allied archers, wielded both for the defense of the user and for nearby allies. It is incredibly heavy and unwieldy.</p>\n<p>AC increases to +4 if you are using the Take Cover action.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">7</td>\n<td class=\"everything-shields_hit-points\">28</td>\n<td class=\"everything-shields_broken-threshold\">14</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "XvNi7lByZCZnK1L9",
+      "name": "Shield Gauntlet",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 3,
+      "category": 8,
+      "traits": "Finesse, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 1,
+      "hp": 5,
+      "hardness": 2,
+      "description": "<p>This gauntlet is finely crafted from thin steel plates that uniquely cover both the inside and outside of the hand. This careful construction allows for relatively fine control with the gauntleted hand, but also grants full protection for grabbing an enemy weapon by the dangerous end. You can wield weapons and carry objects in the hand that is wearing the shield gauntlet, but you aren't considered to be wielding it while you do so, nor can you Raise a Shield or use any shield reactions until the hand is once again free.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">2</td>\n<td class=\"everything-shields_hit-points\">5</td>\n<td class=\"everything-shields_broken-threshold\">2</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "gwGk0Nab3tcCJfhQ",
+      "name": "Targe",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 0.2,
+      "category": 8,
+      "traits": "Finesse, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 1,
+      "hp": 4,
+      "hardness": 1,
+      "description": "<p>This light wooden shield is favored by close-quarters fighters. Most targes feature two thin wooden planks bolted together such that the grain of the wood is perpendicular to increase strength. It is light enough to wield a small weapon in the same hand that the targe is strapped to. You can Raise a Shield with your targe while carrying an object of light bulk, or while wielding a weapon of light bulk that has the agile trait. If you make an attack with this weapon while the shield is raised, your shield is no longer raised after the attack.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">1</td>\n<td class=\"everything-shields_hit-points\">4</td>\n<td class=\"everything-shields_broken-threshold\">2</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "kjGBQuDDpcq4OCSP",
+      "name": "Hoplon",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 10,
+      "category": 8,
+      "traits": "3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 24,
+      "hardness": 5,
+      "description": "<p>This round metal shield affords great protection and durability. While it is the smallest of the heavy shields, its simple and durable construction makes it capable of withstanding many hits. Its smaller profile also makes it the most maneuverable of the heavy shields and unlike the other heavy shields, this prevents the use of the Take Cover action to gain an additional circumstance bonus to AC.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">5</td>\n<td class=\"everything-shields_hit-points\">24</td>\n<td class=\"everything-shields_broken-threshold\">12</td>\n</tr>\n</tbody>\n</table>"
+    },
+    {
+      "uniqueIdentiier": "vGd85vhvTsJ5VRRd",
+      "name": "Kite Shield",
+      "databaseID": 1,
+      "src": "Everything Shields",
+      "itemLevel": 0,
+      "price": 5,
+      "category": 8,
+      "traits": "Deflecting, 3rd Party",
+      "usage": "held in one hand",
+      "ac": 2,
+      "hp": 22,
+      "hardness": 4,
+      "description": "<p>The kite shield is essentially a larger version of the heater shield, usually tapering more sharply at the bottom and being longer as well. It provides more full-body protection at the expense of maneuverability.</p>\n<table class=\"pf2-table\">\n<thead>\n<tr>\n<th>Hardness</th>\n<th>HP</th>\n<th>BT</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td class=\"everything-shields_hardness\">4</td>\n<td class=\"everything-shields_hit-points\">22</td>\n<td class=\"everything-shields_broken-threshold\">11</td>\n</tr>\n</tbody>\n</table>"
+    }
+  ]
+}
